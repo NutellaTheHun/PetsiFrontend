@@ -4,6 +4,7 @@ import type {
     MenuItemSize,
     UpdateMenuItemSizeDto,
 } from "../../entityTypes";
+import { menuItemSizeDtoConverter } from "../dto-converters/menuItemSize.DtoConverter";
 import type { MenuItemSizeRenderContext } from "../property-render/MenuItemSize.render";
 
 export type MenuItemSizeEditContext = Pick<
@@ -15,16 +16,6 @@ export type MenuItemSizeCreateContext = Pick<
     MenuItemSizeRenderContext,
     "setName"
 >;
-
-// DTO converter for MenuItemSize
-const menuItemSizeDtoConverter = {
-    toCreateDto: (entity: Partial<MenuItemSize>): CreateMenuItemSizeDto => ({
-        sizeName: entity.name || "",
-    }),
-    toUpdateDto: (entity: Partial<MenuItemSize>): UpdateMenuItemSizeDto => ({
-        sizeName: entity.name || "",
-    }),
-};
 
 // Context factory functions
 const createMenuItemSizeEditContext = (

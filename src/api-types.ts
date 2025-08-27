@@ -111,524 +111,6 @@ export interface paths {
         patch: operations["RoleController_update"];
         trace?: never;
     };
-    "/orders": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Orders */
-        get: operations["OrderController_findAll"];
-        put?: never;
-        /** Creates a Order */
-        post: operations["OrderController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/orders/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Order */
-        get: operations["OrderController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Order */
-        delete: operations["OrderController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Order */
-        patch: operations["OrderController_update"];
-        trace?: never;
-    };
-    "/order-categories": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Order Types */
-        get: operations["OrderCategoryController_findAll"];
-        put?: never;
-        /** Creates a Order Type */
-        post: operations["OrderCategoryController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/order-categories/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Order Type */
-        get: operations["OrderCategoryController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Order Type */
-        delete: operations["OrderCategoryController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Order Type */
-        patch: operations["OrderCategoryController_update"];
-        trace?: never;
-    };
-    "/order-menu-items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Order Menu Items */
-        get: operations["OrderMenuItemController_findAll"];
-        put?: never;
-        /** Creates a Order Menu Item */
-        post: operations["OrderMenuItemController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/order-menu-items/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Order Menu Item */
-        get: operations["OrderMenuItemController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Order Menu Item */
-        delete: operations["OrderMenuItemController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Order Menu Item */
-        patch: operations["OrderMenuItemController_update"];
-        trace?: never;
-    };
-    "/order-container-items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Order Menu Item Component */
-        get: operations["OrderContainerItemController_findAll"];
-        put?: never;
-        /** Creates a Order Menu Item Component */
-        post: operations["OrderContainerItemController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/order-container-items/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Order Menu Item Component */
-        get: operations["OrderContainerItemController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Order Menu Item Component */
-        delete: operations["OrderContainerItemController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Order Menu Item Component */
-        patch: operations["OrderContainerItemController_update"];
-        trace?: never;
-    };
-    "/menu-item-categories": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Menu Item Categories */
-        get: operations["MenuItemCategoryController_findAll"];
-        put?: never;
-        /** Creates a Menu Item Category */
-        post: operations["MenuItemCategoryController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/menu-item-categories/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Menu Item Category */
-        get: operations["MenuItemCategoryController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Menu Item Category */
-        delete: operations["MenuItemCategoryController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Menu Item Category */
-        patch: operations["MenuItemCategoryController_update"];
-        trace?: never;
-    };
-    "/menu-item-sizes": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Menu Item Sizes */
-        get: operations["MenuItemSizeController_findAll"];
-        put?: never;
-        /** Creates a Menu Item Size */
-        post: operations["MenuItemSizeController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/menu-item-sizes/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Menu Item Size */
-        get: operations["MenuItemSizeController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Menu Item Size */
-        delete: operations["MenuItemSizeController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Menu Item Size */
-        patch: operations["MenuItemSizeController_update"];
-        trace?: never;
-    };
-    "/menu-items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Menu Items */
-        get: operations["MenuItemController_findAll"];
-        put?: never;
-        /** Creates a Menu Item */
-        post: operations["MenuItemController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/menu-items/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Menu Item */
-        get: operations["MenuItemController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Menu Item */
-        delete: operations["MenuItemController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Menu Item */
-        patch: operations["MenuItemController_update"];
-        trace?: never;
-    };
-    "/menu-item-container-items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Menu Item Components */
-        get: operations["MenuItemContainerItemController_findAll"];
-        put?: never;
-        /** Creates a Menu Item Component */
-        post: operations["MenuItemContainerItemController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/menu-item-container-items/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Menu Item Component */
-        get: operations["MenuItemContainerItemController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Menu Item Component */
-        delete: operations["MenuItemContainerItemController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Menu Item Component */
-        patch: operations["MenuItemContainerItemController_update"];
-        trace?: never;
-    };
-    "/menu-item-container-options": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Menu Item Component Options */
-        get: operations["MenuItemContainerOptionsController_findAll"];
-        put?: never;
-        /** Creates Menu Item Component Options */
-        post: operations["MenuItemContainerOptionsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/menu-item-container-options/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves Menu Item Component Options */
-        get: operations["MenuItemContainerOptionsController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes Menu Item Component Options */
-        delete: operations["MenuItemContainerOptionsController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates Menu Item Component Options */
-        patch: operations["MenuItemContainerOptionsController_update"];
-        trace?: never;
-    };
-    "/menu-item-container-rules": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Component Option */
-        get: operations["MenuItemContainerRuleController_findAll"];
-        put?: never;
-        /** Creates a Menu item container component option (1 rule of the container options determing a valid menuItem and its allowed sizes) */
-        post: operations["MenuItemContainerRuleController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/menu-item-container-rules/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Component Option */
-        get: operations["MenuItemContainerRuleController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Component Option */
-        delete: operations["MenuItemContainerRuleController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Component Option */
-        patch: operations["MenuItemContainerRuleController_update"];
-        trace?: never;
-    };
-    "/templates": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Templates */
-        get: operations["TemplateController_findAll"];
-        put?: never;
-        /** Creates a Template */
-        post: operations["TemplateController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/templates/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Template */
-        get: operations["TemplateController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Template */
-        delete: operations["TemplateController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Template */
-        patch: operations["TemplateController_update"];
-        trace?: never;
-    };
-    "/template-menu-items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Template Menu Items */
-        get: operations["TemplateMenuItemController_findAll"];
-        put?: never;
-        /** Creates a Template Menu Item */
-        post: operations["TemplateMenuItemController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/template-menu-items/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Template Menu Item */
-        get: operations["TemplateMenuItemController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Template Menu Item */
-        delete: operations["TemplateMenuItemController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Template Menu Item */
-        patch: operations["TemplateMenuItemController_update"];
-        trace?: never;
-    };
-    "/labels": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Labels */
-        get: operations["LabelController_findAll"];
-        put?: never;
-        /** Creates a Label */
-        post: operations["LabelController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/labels/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Label */
-        get: operations["LabelController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Label */
-        delete: operations["LabelController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Label */
-        patch: operations["LabelController_update"];
-        trace?: never;
-    };
-    "/label-types": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves an array of Label Types */
-        get: operations["LabelTypeController_findAll"];
-        put?: never;
-        /** Creates a Label Type */
-        post: operations["LabelTypeController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/label-types/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Retrieves one Label Type */
-        get: operations["LabelTypeController_findOne"];
-        put?: never;
-        post?: never;
-        /** Removes a Label Type */
-        delete: operations["LabelTypeController_remove"];
-        options?: never;
-        head?: never;
-        /** Updates a Label Type */
-        patch: operations["LabelTypeController_update"];
-        trace?: never;
-    };
     "/inventory-areas": {
         parameters: {
             query?: never;
@@ -999,6 +481,450 @@ export interface paths {
         patch: operations["UnitOfMeasureCategoryController_update"];
         trace?: never;
     };
+    "/labels": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Labels */
+        get: operations["LabelController_findAll"];
+        put?: never;
+        /** Creates a Label */
+        post: operations["LabelController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/labels/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Label */
+        get: operations["LabelController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Label */
+        delete: operations["LabelController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Label */
+        patch: operations["LabelController_update"];
+        trace?: never;
+    };
+    "/label-types": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Label Types */
+        get: operations["LabelTypeController_findAll"];
+        put?: never;
+        /** Creates a Label Type */
+        post: operations["LabelTypeController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/label-types/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Label Type */
+        get: operations["LabelTypeController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Label Type */
+        delete: operations["LabelTypeController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Label Type */
+        patch: operations["LabelTypeController_update"];
+        trace?: never;
+    };
+    "/menu-item-categories": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Menu Item Categories */
+        get: operations["MenuItemCategoryController_findAll"];
+        put?: never;
+        /** Creates a Menu Item Category */
+        post: operations["MenuItemCategoryController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/menu-item-categories/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Menu Item Category */
+        get: operations["MenuItemCategoryController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Menu Item Category */
+        delete: operations["MenuItemCategoryController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Menu Item Category */
+        patch: operations["MenuItemCategoryController_update"];
+        trace?: never;
+    };
+    "/menu-item-sizes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Menu Item Sizes */
+        get: operations["MenuItemSizeController_findAll"];
+        put?: never;
+        /** Creates a Menu Item Size */
+        post: operations["MenuItemSizeController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/menu-item-sizes/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Menu Item Size */
+        get: operations["MenuItemSizeController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Menu Item Size */
+        delete: operations["MenuItemSizeController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Menu Item Size */
+        patch: operations["MenuItemSizeController_update"];
+        trace?: never;
+    };
+    "/menu-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Menu Items */
+        get: operations["MenuItemController_findAll"];
+        put?: never;
+        /** Creates a Menu Item */
+        post: operations["MenuItemController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/menu-items/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Menu Item */
+        get: operations["MenuItemController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Menu Item */
+        delete: operations["MenuItemController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Menu Item */
+        patch: operations["MenuItemController_update"];
+        trace?: never;
+    };
+    "/menu-item-container-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Menu Item Components */
+        get: operations["MenuItemContainerItemController_findAll"];
+        put?: never;
+        /** Creates a Menu Item Component */
+        post: operations["MenuItemContainerItemController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/menu-item-container-items/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Menu Item Component */
+        get: operations["MenuItemContainerItemController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Menu Item Component */
+        delete: operations["MenuItemContainerItemController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Menu Item Component */
+        patch: operations["MenuItemContainerItemController_update"];
+        trace?: never;
+    };
+    "/menu-item-container-options": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Menu Item Component Options */
+        get: operations["MenuItemContainerOptionsController_findAll"];
+        put?: never;
+        /** Creates Menu Item Component Options */
+        post: operations["MenuItemContainerOptionsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/menu-item-container-options/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves Menu Item Component Options */
+        get: operations["MenuItemContainerOptionsController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes Menu Item Component Options */
+        delete: operations["MenuItemContainerOptionsController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates Menu Item Component Options */
+        patch: operations["MenuItemContainerOptionsController_update"];
+        trace?: never;
+    };
+    "/menu-item-container-rules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Component Option */
+        get: operations["MenuItemContainerRuleController_findAll"];
+        put?: never;
+        /** Creates a Menu item container component option (1 rule of the container options determing a valid menuItem and its allowed sizes) */
+        post: operations["MenuItemContainerRuleController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/menu-item-container-rules/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Component Option */
+        get: operations["MenuItemContainerRuleController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Component Option */
+        delete: operations["MenuItemContainerRuleController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Component Option */
+        patch: operations["MenuItemContainerRuleController_update"];
+        trace?: never;
+    };
+    "/orders": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Orders */
+        get: operations["OrderController_findAll"];
+        put?: never;
+        /** Creates a Order */
+        post: operations["OrderController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/orders/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Order */
+        get: operations["OrderController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Order */
+        delete: operations["OrderController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Order */
+        patch: operations["OrderController_update"];
+        trace?: never;
+    };
+    "/order-categories": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Order Types */
+        get: operations["OrderCategoryController_findAll"];
+        put?: never;
+        /** Creates a Order Type */
+        post: operations["OrderCategoryController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/order-categories/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Order Type */
+        get: operations["OrderCategoryController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Order Type */
+        delete: operations["OrderCategoryController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Order Type */
+        patch: operations["OrderCategoryController_update"];
+        trace?: never;
+    };
+    "/order-menu-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Order Menu Items */
+        get: operations["OrderMenuItemController_findAll"];
+        put?: never;
+        /** Creates a Order Menu Item */
+        post: operations["OrderMenuItemController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/order-menu-items/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Order Menu Item */
+        get: operations["OrderMenuItemController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Order Menu Item */
+        delete: operations["OrderMenuItemController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Order Menu Item */
+        patch: operations["OrderMenuItemController_update"];
+        trace?: never;
+    };
+    "/order-container-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Order Menu Item Component */
+        get: operations["OrderContainerItemController_findAll"];
+        put?: never;
+        /** Creates a Order Menu Item Component */
+        post: operations["OrderContainerItemController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/order-container-items/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Order Menu Item Component */
+        get: operations["OrderContainerItemController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Order Menu Item Component */
+        delete: operations["OrderContainerItemController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Order Menu Item Component */
+        patch: operations["OrderContainerItemController_update"];
+        trace?: never;
+    };
     "/recipes": {
         parameters: {
             query?: never;
@@ -1145,6 +1071,80 @@ export interface paths {
         head?: never;
         /** Updates a Recipe Ingredient */
         patch: operations["RecipeIngredientController_update"];
+        trace?: never;
+    };
+    "/templates": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Templates */
+        get: operations["TemplateController_findAll"];
+        put?: never;
+        /** Creates a Template */
+        post: operations["TemplateController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/templates/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Template */
+        get: operations["TemplateController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Template */
+        delete: operations["TemplateController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Template */
+        patch: operations["TemplateController_update"];
+        trace?: never;
+    };
+    "/template-menu-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves an array of Template Menu Items */
+        get: operations["TemplateMenuItemController_findAll"];
+        put?: never;
+        /** Creates a Template Menu Item */
+        post: operations["TemplateMenuItemController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/template-menu-items/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Retrieves one Template Menu Item */
+        get: operations["TemplateMenuItemController_findOne"];
+        put?: never;
+        post?: never;
+        /** Removes a Template Menu Item */
+        delete: operations["TemplateMenuItemController_remove"];
+        options?: never;
+        head?: never;
+        /** Updates a Template Menu Item */
+        patch: operations["TemplateMenuItemController_update"];
         trace?: never;
     };
 }
@@ -1294,6 +1294,830 @@ export interface components {
              * @example manager
              */
             roleName?: string;
+        };
+        InventoryArea: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description The name of the area
+             * @example dry storage
+             */
+            areaName: string;
+            /**
+             * @description A list of inventory counts performed within the area
+             * @example {
+             *       "id": 1,
+             *       "countDate": "2025-08-24T18:50:57.255Z",
+             *       "inventoryArea": {},
+             *       "countedItems": [
+             *         {}
+             *       ]
+             *     }
+             */
+            inventoryCounts: components["schemas"]["InventoryAreaCount"][];
+        };
+        InventoryItemCategory: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description Name of the category
+             * @example Produce
+             */
+            categoryName: string;
+            /**
+             * @description List of items referencing the category instance
+             * @example [
+             *       {
+             *         "id": 1,
+             *         "itemName": "flour",
+             *         "category": {},
+             *         "vendor": {},
+             *         "itemSizes": [
+             *           {}
+             *         ]
+             *       }
+             *     ]
+             */
+            categoryItems: components["schemas"]["InventoryItem"][];
+        };
+        InventoryItemVendor: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description Name of the vendor
+             * @example Dollar Tree
+             */
+            vendorName: string;
+            /**
+             * @description InventoryItems from the vendor
+             * @example [
+             *       {
+             *         "id": 1,
+             *         "itemName": "flour",
+             *         "category": {},
+             *         "vendor": {},
+             *         "itemSizes": [
+             *           {}
+             *         ]
+             *       }
+             *     ]
+             */
+            vendorItems: components["schemas"]["InventoryItem"][];
+        };
+        UnitOfMeasureCategory: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description Name of the category
+             * @example Volume
+             */
+            categoryName: string;
+            /**
+             * @description List of units of measure under the category
+             * @example [
+             *       {
+             *         "id": 1,
+             *         "name": "pound",
+             *         "abbreviation": "lbs",
+             *         "category": {}
+             *       }
+             *     ]
+             */
+            unitsOfMeasure: components["schemas"]["UnitOfMeasure"][];
+            /**
+             * @description The designated unit all other units under this category use for conversions.
+             * @example {
+             *       "id": 1,
+             *       "name": "pound",
+             *       "abbreviation": "lbs",
+             *       "category": {}
+             *     }
+             */
+            baseConversionUnit?: components["schemas"]["UnitOfMeasure"] | null;
+        };
+        UnitOfMeasure: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /** @example  */
+            name: string;
+            /** @example  */
+            abbreviation: string;
+            /** @example {
+             *       "id": 1,
+             *       "categoryName": "Weight",
+             *       "unitsOfMeasure": [
+             *         {}
+             *       ]
+             *     } */
+            category?: components["schemas"]["UnitOfMeasureCategory"];
+            /** @example  */
+            conversionFactorToBase?: string;
+        };
+        InventoryItemPackage: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description Name description of a package type
+             * @example Box
+             */
+            packageName: string;
+        };
+        InventoryItemSize: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description The measure quantity of the measureUnit property
+             * @example 8
+             */
+            measureAmount: number;
+            /**
+             * @description The unit of measure scaling the measureAmount property
+             * @example {
+             *       "id": 1,
+             *       "name": "pound",
+             *       "abbreviation": "lbs",
+             *       "category": {
+             *         "id": 1,
+             *         "categoryName": "Weight",
+             *         "unitsOfMeasure": [
+             *           {}
+             *         ]
+             *       }
+             *     }
+             */
+            measureUnit: components["schemas"]["UnitOfMeasure"];
+            /**
+             * @description The type of package for this item's size.
+             * @example {
+             *       "id": 1,
+             *       "packageName": "box"
+             *     }
+             */
+            packageType: components["schemas"]["InventoryItemPackage"];
+            /**
+             * @description The inventoryitem associated with this InventoryItemSize
+             * @example {
+             *       "id": 1,
+             *       "itemName": "flour",
+             *       "category": {},
+             *       "vendor": {},
+             *       "itemSizes": [
+             *         {}
+             *       ]
+             *     }
+             */
+            inventoryItem: components["schemas"]["InventoryItem"];
+            /**
+             * @description The cost for this inventory item / size combination
+             * @example 8.49
+             */
+            cost: string;
+        };
+        InventoryItem: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /** @example  */
+            itemName: string;
+            /**
+             * @description The assigned category
+             * @example {
+             *       "id": 1,
+             *       "categoryName": "dry goods",
+             *       "categoryItems": [
+             *         {}
+             *       ]
+             *     }
+             */
+            category?: components["schemas"]["InventoryItemCategory"] | null;
+            /**
+             * @description The assigned Vendor
+             * @example {
+             *       "id": 1,
+             *       "vendorName": "shaws",
+             *       "vendorItems": [
+             *         {}
+             *       ]
+             *     }
+             */
+            vendor?: components["schemas"]["InventoryItemVendor"] | null;
+            /**
+             * @description The size options to the item
+             * @example [
+             *       {
+             *         "id": 1,
+             *         "measureAmount": 2,
+             *         "measureUnit": {
+             *           "id": 1,
+             *           "name": "pound",
+             *           "abbreviation": "lbs",
+             *           "category": {}
+             *         },
+             *         "packageType": {
+             *           "id": 1,
+             *           "packageName": "box"
+             *         },
+             *         "inventoryItem": {},
+             *         "cost": "18.99"
+             *       }
+             *     ]
+             */
+            itemSizes: components["schemas"]["InventoryItemSize"][];
+        };
+        InventoryAreaItem: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description The inventory count this item was recorded
+             * @example {
+             *       "id": 1,
+             *       "countDate": "2025-08-24T18:50:57.255Z",
+             *       "inventoryArea": {},
+             *       "countedItems": [
+             *         {}
+             *       ]
+             *     }
+             */
+            parentInventoryCount: components["schemas"]["InventoryAreaCount"];
+            /**
+             * @description The inventory item that was recorded
+             * @example {
+             *       "id": 1,
+             *       "itemName": "flour",
+             *       "category": {},
+             *       "vendor": {},
+             *       "itemSizes": [
+             *         {}
+             *       ]
+             *     }
+             */
+            countedItem: components["schemas"]["InventoryItem"];
+            /**
+             * @description The unit amount of the recorded inventory item / size combination
+             * @example 1
+             */
+            amount: number;
+            /**
+             * @description The size of the inventory item recorded
+             * @example {
+             *       "id": 1,
+             *       "measureAmount": 2,
+             *       "measureUnit": {
+             *         "id": 1,
+             *         "name": "pound",
+             *         "abbreviation": "lbs",
+             *         "category": {}
+             *       },
+             *       "packageType": {
+             *         "id": 1,
+             *         "packageName": "box"
+             *       },
+             *       "inventoryItem": {},
+             *       "cost": "18.99"
+             *     }
+             */
+            countedItemSize: components["schemas"]["InventoryItemSize"];
+        };
+        InventoryAreaCount: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * Format: date-time
+             * @description The date the count was taken
+             * @example 2025-06-05T23:00:17.814Z
+             */
+            countDate: string;
+            /**
+             * @description The area where the count was taken
+             * @example {
+             *       "id": 1,
+             *       "areaName": "dry storage",
+             *       "inventoryCounts": [
+             *         {}
+             *       ]
+             *     }
+             */
+            inventoryArea: components["schemas"]["InventoryArea"];
+            /**
+             * @description Inventory items that were recorded during the count.
+             * @example [
+             *       {
+             *         "id": 1,
+             *         "parentInventoryCount": {},
+             *         "countedItem": {
+             *           "id": 1,
+             *           "itemName": "flour",
+             *           "category": {},
+             *           "vendor": {},
+             *           "itemSizes": [
+             *             {}
+             *           ]
+             *         },
+             *         "amount": 1,
+             *         "countedItemSize": {
+             *           "id": 1,
+             *           "measureAmount": 2,
+             *           "measureUnit": {
+             *             "id": 1,
+             *             "name": "pound",
+             *             "abbreviation": "lbs",
+             *             "category": {}
+             *           },
+             *           "packageType": {
+             *             "id": 1,
+             *             "packageName": "box"
+             *           },
+             *           "inventoryItem": {},
+             *           "cost": "18.99"
+             *         }
+             *       }
+             *     ]
+             */
+            countedItems: components["schemas"]["InventoryAreaItem"][];
+        };
+        CreateInventoryAreaDto: {
+            /**
+             * @description Name of the InventoryArea.
+             * @example Dry Storage
+             */
+            areaName: string;
+        };
+        UpdateInventoryAreaDto: {
+            /**
+             * @description Name of the InventoryArea.
+             * @example Dry Storage
+             */
+            areaName?: string;
+        };
+        CreateInventoryItemSizeDto: {
+            /**
+             * @description Id of InventoryItem entity. Is required if sending DTO to inventory-item-size endpoint. Is not required if sending DTO as a nested dto of a create inventory-item request.
+             * @example 1
+             */
+            inventoryItemId?: number | null;
+            /**
+             * @description Id of UnitofMeasure entity.
+             * @example 2
+             */
+            measureUnitId: number;
+            /**
+             * @description the unit quantity of the UnitofMeasure entity.
+             * @example 10
+             */
+            measureAmount: number;
+            /**
+             * @description Id of InventoryItemPackage entity.
+             * @example 3
+             */
+            inventoryPackageId: number;
+            /**
+             * @description Price paid for the InventoryItem entity.
+             * @example 4.99
+             */
+            cost: number;
+        };
+        UpdateInventoryItemSizeDto: {
+            /**
+             * @description Id of UnitofMeasure entity.
+             * @example 1
+             */
+            measureUnitId?: number;
+            /**
+             * @description the unit quantity of the UnitofMeasure entity.
+             * @example 10
+             */
+            measureAmount?: number;
+            /**
+             * @description Id of InventoryItemPackage entity.
+             * @example 2
+             */
+            inventoryPackageId?: number;
+            /**
+             * @description Prsice paid for the InventoryItem entity.
+             * @example 3.99
+             */
+            cost?: number;
+        };
+        NestedInventoryItemSizeDto: {
+            /**
+             * @description Determines if this dto is to update or create a resource
+             * @example update
+             * @enum {string}
+             */
+            mode: "create" | "update";
+            /**
+             * @description Id for InventoryItemSize entity when updating
+             * @example 1
+             */
+            id?: number;
+            /**
+             * @description CreateInventoryItemSizeDto for InventoryItemSize entity.
+             * @example {
+             *       "measureUnitId": 1,
+             *       "measureAmount": 10,
+             *       "inventoryPackageId": 1,
+             *       "cost": 100
+             *     }
+             */
+            createDto?: components["schemas"]["CreateInventoryItemSizeDto"];
+            /**
+             * @description UpdateInventoryItemSizeDto for InventoryItemSize entity.
+             * @example {
+             *       "measureUnitId": 1,
+             *       "measureAmount": 10,
+             *       "inventoryPackageId": 1,
+             *       "cost": 100
+             *     }
+             */
+            updateDto?: components["schemas"]["UpdateInventoryItemSizeDto"];
+        };
+        CreateInventoryAreaItemDto: {
+            /**
+             * @description Id for InventoryAreaCount entity. Is required if sending DTO to inventory-area-item endpoint. Is not required if sending DTO as a nested dto of a create inventory-area-count request.
+             * @example 1
+             */
+            parentInventoryCountId?: number | null;
+            /**
+             * @description Id for InventoryItem entity.
+             * @example 2
+             */
+            countedInventoryItemId: number;
+            /**
+             * @description The amount of InventoryItem per unit.
+             * @example 6
+             */
+            countedAmount: number;
+            /**
+             * @description Id for InventoryItemSize entity. If countedItemSizeId is null, countedItemSizeDto must be populated.
+             * @example 3
+             */
+            countedItemSizeId: number | null;
+            /**
+             * @description Is optional, if countedItemSizeDto is null, countedItemSizeId must be populated.
+             * @example {
+             *       "mode": "create",
+             *       "createDto": {
+             *         "measureUnitId": 1,
+             *         "measureAmount": 2,
+             *         "inventoryPackageId": 3,
+             *         "cost": 4.99
+             *       }
+             *     }
+             */
+            countedItemSizeDto: components["schemas"]["NestedInventoryItemSizeDto"] | null;
+        };
+        UpdateInventoryAreaItemDto: {
+            /**
+             * @description Id for InventoryItem entity.
+             * @example 1
+             */
+            countedInventoryItemId?: number;
+            /**
+             * @description The amount of InventoryItem per unit.
+             * @example 6
+             */
+            countedAmount?: number;
+            /**
+             * @description Id for InventoryItemSize entity. If countedItemSizeId is populated, countedItemSizeDto must be null/undefined.
+             * @example 2
+             */
+            countedItemSizeId?: number | null;
+            /**
+             * @description If countedItemSizeDto is populated, countedItemSizeId must be null/undefined.
+             * @example {
+             *       "mode": "update",
+             *       "id": 5,
+             *       "updateDto": {
+             *         "measureUnitId": 1,
+             *         "measureAmount": 2,
+             *         "inventoryPackageId": 3,
+             *         "cost": 4
+             *       }
+             *     }
+             */
+            countedItemSizeDto?: components["schemas"]["NestedInventoryItemSizeDto"] | null;
+        };
+        NestedInventoryAreaItemDto: {
+            /**
+             * @description Determines if this dto is to update or create a resource
+             * @example create
+             * @enum {string}
+             */
+            mode: "create" | "update";
+            /**
+             * @description Id for InventoryAreaItem entity when updating
+             * @example 1
+             */
+            id?: number;
+            /**
+             * @description CreateInventoryAreaItemDto for InventoryAreaItem entity.
+             * @example {
+             *       "parentInventoryCountId": 1,
+             *       "countedInventoryItemId": 2,
+             *       "countedAmount": 3,
+             *       "countedItemSizeId": 4,
+             *       "countedItemSizeDto": {
+             *         "inventoryItemId": 1,
+             *         "measureUnitId": 2,
+             *         "measureAmount": 3,
+             *         "inventoryPackageId": 4,
+             *         "cost": 5
+             *       }
+             *     }
+             */
+            createDto?: components["schemas"]["CreateInventoryAreaItemDto"];
+            /**
+             * @description UpdateInventoryAreaItemDto for InventoryAreaItem entity.
+             * @example {
+             *       "countedInventoryItemId": 1,
+             *       "countedAmount": 2,
+             *       "countedItemSizeId": 3,
+             *       "countedItemSizeDto": {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "inventoryItemId": 1,
+             *           "measureUnitId": 2,
+             *           "measureAmount": 3,
+             *           "inventoryPackageId": 4,
+             *           "cost": 5.99
+             *         }
+             *       }
+             *     }
+             */
+            updateDto?: components["schemas"]["UpdateInventoryAreaItemDto"];
+        };
+        CreateInventoryAreaCountDto: {
+            /**
+             * @description Id for InventoryArea entity.
+             * @example 1
+             */
+            inventoryAreaId: number;
+            /**
+             * @description Counted InventoryItems for the InventoryAreaCount.
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "countedInventoryItemId": 1,
+             *           "countedAmount": 2,
+             *           "countedItemSizeId": 3,
+             *           "countedItemSizeDto": {
+             *             "mode": "create",
+             *             "createDto": {
+             *               "measureUnitId": 4,
+             *               "measureAmount": 5,
+             *               "inventoryPackageId": 6,
+             *               "cost": 7.99
+             *             }
+             *           }
+             *         }
+             *       }
+             *     ]
+             */
+            itemCountDtos: components["schemas"]["NestedInventoryAreaItemDto"][];
+        };
+        UpdateInventoryAreaCountDto: {
+            /**
+             * @description Id for Inventory-Area entity.
+             * @example 1
+             */
+            inventoryAreaId?: number;
+            /**
+             * @description Counted InventoryItems for the InventoryAreaCount.
+             * @example [
+             *       {
+             *         "id": 1,
+             *         "dto": {
+             *           "measureUnitId": 4,
+             *           "measureAmount": 5,
+             *           "inventoryPackageId": 6,
+             *           "cost": 7.99
+             *         }
+             *       }
+             *     ]
+             */
+            itemCountDtos?: components["schemas"]["NestedInventoryAreaItemDto"][];
+        };
+        CreateInventoryItemDto: {
+            /**
+             * @description Name of InventoryItem entity.
+             * @example Evaporated Milk
+             */
+            itemName: string;
+            /**
+             * @description Id of InventoryItemCategory entity.
+             * @example 1
+             */
+            inventoryItemCategoryId?: number | null;
+            /**
+             * @description Id of InventoryItemVendor entity.
+             * @example 2
+             */
+            vendorId?: number | null;
+            /**
+             * @description Child dtos are used when creating/updating an entity through a parent (InventoryItem).
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "measureUnitId": 1,
+             *           "measureAmount": 2,
+             *           "inventoryPackageId": 3,
+             *           "cost": 4.99
+             *         }
+             *       }
+             *     ]
+             */
+            itemSizeDtos?: components["schemas"]["NestedInventoryItemSizeDto"][] | null;
+        };
+        UpdateInventoryItemDto: {
+            /**
+             * @description Name of InventoryItem entity.
+             * @example Sliced Almonds
+             */
+            itemName?: string;
+            /**
+             * @description Id of InventoryItemCategory entity.
+             * @example 1
+             */
+            inventoryItemCategoryId?: number | null;
+            /**
+             * @description Id of InventoryItemVendor entity.
+             * @example 2
+             */
+            vendorId?: number | null;
+            /**
+             * @description Mixed array of CreateInventoryItemSizeDtos and NestedUpdateInventoryItemSizeDtos.
+             * @example [
+             *       {
+             *         "mode": "update",
+             *         "id": 1,
+             *         "updateDto": {
+             *           "measureUnitId": 1,
+             *           "measureAmount": 2,
+             *           "inventoryPackageId": 3,
+             *           "cost": 4
+             *         }
+             *       },
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "inventoryItemId": 1,
+             *           "measureUnitId": 2,
+             *           "measureAmount": 3,
+             *           "inventoryPackageId": 4,
+             *           "cost": 5
+             *         }
+             *       }
+             *     ]
+             */
+            itemSizeDtos?: components["schemas"]["NestedInventoryItemSizeDto"][] | null;
+        };
+        CreateInventoryItemCategoryDto: {
+            /**
+             * @description Name of InventoryItemCategory entity.
+             * @example Dairy
+             */
+            itemCategoryName: string;
+        };
+        UpdateInventoryItemCategoryDto: {
+            /**
+             * @description Name of InventoryItemCategory entity.
+             * @example Dry Goods
+             */
+            itemCategoryName?: string;
+        };
+        CreateInventoryItemPackageDto: {
+            /**
+             * @description Name for InventoryItemPackage entity.
+             * @example Box
+             */
+            packageName: string;
+        };
+        UpdateInventoryItemPackageDto: {
+            /**
+             * @description Name for InventoryItemPackage entity.
+             * @example Can
+             */
+            packageName?: string;
+        };
+        UpdateMenuItemSizeDto: {
+            /**
+             * @description Name of MenuItemSize entity.
+             * @example medium
+             */
+            sizeName?: string;
+        };
+        CreateInventoryItemVendorDto: {
+            /**
+             * @description Name of InventoryItemVendor entity.
+             * @example Cysco
+             */
+            vendorName: string;
+        };
+        UpdateInventoryItemVendorDto: {
+            /**
+             * @description Name of InventoryItemVendor entity.
+             * @example Driscols
+             */
+            vendorName?: string;
+        };
+        CreateUnitOfMeasureDto: {
+            /**
+             * @description Name of the UnitofMeasure entity.
+             * @example Pound
+             */
+            unitName: string;
+            /**
+             * @description abbrieviation of the UnitofMeasure entity's name.
+             * @example lb
+             */
+            abbreviation: string;
+            /**
+             * @description Id of the UnitofMeasureCategory entity that the UnitofMeasure falls under.
+             * @example 1
+             */
+            categoryId?: number;
+            /**
+             * @description The conversion factor stored as a string to prevent rounding errors, to the base amount.
+             * @example 3785.4080001023799014
+             */
+            conversionFactorToBase?: string;
+        };
+        UpdateUnitOfMeasureDto: {
+            /**
+             * @description Name of the UnitofMeasure entity.
+             * @example Kilogram
+             */
+            unitName?: string;
+            /**
+             * @description abbrieviation of the UnitofMeasure entity's name.
+             * @example kg
+             */
+            abbreviation?: string;
+            /**
+             * @description Id of the UnitofMeasureCategory entity that the UnitofMeasure falls under.
+             * @example 1
+             */
+            categoryId?: number;
+            /**
+             * @description The conversion factor stored as a string to prevent rounding errors, to the base amount.
+             * @example 3785.4080001023799014
+             */
+            conversionFactorToBase?: string;
+        };
+        CreateUnitOfMeasureCategoryDto: {
+            /**
+             * @description Name of UnitCategory entity.
+             * @example Weight
+             */
+            categoryName: string;
+            /**
+             * @description The UnitOfMeasure entity that all UnitofMeasure entities under the category convert to as part of conversions.
+             * @example 1
+             */
+            baseUnitId?: number | null;
+        };
+        UpdateUnitOfMeasureCategoryDto: {
+            /**
+             * @description Name of UnitCategory entity.
+             * @example Volume
+             */
+            categoryName?: string;
+            /**
+             * @description The UnitOfMeasure entity that all UnitofMeasure entities under the category convert to as part of conversions.
+             * @example 1
+             */
+            baseUnitId?: number | null;
         };
         MenuItemCategory: {
             /**
@@ -1653,6 +2477,611 @@ export interface components {
              */
             updatedAt: string;
         };
+        LabelType: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description Name of the label type
+             * @example 4x2
+             */
+            labelTypeName: string;
+            /**
+             * @description Length of the label in hundreths of an inch
+             * @example 400
+             */
+            labelTypeLength: number;
+            /**
+             * @description Width of the label in hundreths of an inch
+             * @example 200
+             */
+            labelTypeWidth: number;
+        };
+        Label: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description The MenuItem this label is for
+             * @example {
+             *       "id": 1,
+             *       "itemname": "Classic Apple",
+             *       "category": {},
+             *       "validSizes": [
+             *         {
+             *           "id": 1,
+             *           "name": "medium"
+             *         }
+             *       ],
+             *       "definedContainerItems": [
+             *         {}
+             *       ],
+             *       "containerOptions": {}
+             *     }
+             */
+            menuItem: components["schemas"]["MenuItem"];
+            /**
+             * @description URL path to the stored image file
+             * @example http://toMyImages.gov
+             */
+            imageUrl: string;
+            /**
+             * @description The label type describing size characteristics
+             * @example {
+             *       "id": 1,
+             *       "labelTypeName": "4x2",
+             *       "labelTypeLength": 400,
+             *       "labelTypeWidth": 200
+             *     }
+             */
+            labelType: components["schemas"]["LabelType"];
+        };
+        CreateLabelDto: {
+            /**
+             * @description Id of MenuItem entity.
+             * @example 1
+             */
+            menuItemId: number;
+            /**
+             * @description URL to image on offsite storage.
+             * @example label/url.com
+             */
+            imageUrl: string;
+            /**
+             * @description Id of LabelType entity.
+             * @example 2
+             */
+            labelTypeId: number;
+        };
+        UpdateLabelDto: {
+            /**
+             * @description Id of MenuItem entity.
+             * @example 1
+             */
+            menuItemId?: number;
+            /**
+             * @description URL to image on offsite storage.
+             * @example url/image.com
+             */
+            imageUrl?: string;
+            /**
+             * @description Id of LabelType entity.
+             * @example 2
+             */
+            labelTypeId?: number;
+        };
+        CreateLabelTypeDto: {
+            /**
+             * @description Name of the LabelType entity.
+             * @example 4x2
+             */
+            labelTypeName: string;
+            /**
+             * @description The length of the label type in hundreths of an inch
+             * @example 400
+             */
+            labelTypeLength: number;
+            /**
+             * @description The length of the label type in hundreths of an inch
+             * @example 200
+             */
+            labelTypeWidth: number;
+        };
+        UpdateLabelTypeDto: {
+            /**
+             * @description Name of the LabelType entity.
+             * @example 2x1
+             */
+            labelTypeName?: string;
+            /**
+             * @description The length of the label type in hundreths of an inch
+             * @example 200
+             */
+            labelTypeLength?: number;
+            /**
+             * @description The length of the label type in hundreths of an inch
+             * @example 100
+             */
+            labelTypeWidth?: number;
+        };
+        CreateMenuItemCategoryDto: {
+            /**
+             * @description Name of the MenuItemCategory.
+             * @example Pastry
+             */
+            categoryName: string;
+        };
+        UpdateMenuItemCategoryDto: {
+            /**
+             * @description Name of the MenuItemCategory.
+             * @example Pie
+             */
+            categoryName?: string;
+        };
+        CreateMenuItemSizeDto: {
+            /**
+             * @description Name of MenuItemSize entity.
+             * @example medium
+             */
+            sizeName: string;
+        };
+        CreateMenuItemContainerItemDto: {
+            /**
+             * @description Id of a MenuItem entity, the parent container to the child MenuItem component. Is required if sending DTO to menu-item-container-item endpoint. Is not required if sending DTO as a nested dto of a create menu-item request.
+             * @example 1
+             */
+            parentContainerId?: number | null;
+            /**
+             * @description Id of a MenuItemSize entity of the parent container
+             * @example 2
+             */
+            parentContainerSizeId: number;
+            /**
+             * @description Id of a MenuItem entity. Represents the contained MenuItem item.
+             * @example 3
+             */
+            containedMenuItemId: number;
+            /**
+             * @description Id of a MenuItemSize entity. The size of the contained item
+             * @example 4
+             */
+            containedMenuItemSizeId: number;
+            /**
+             * @description The amount of MenuItem/MenuItemSize combination
+             * @example 5
+             */
+            quantity: number;
+        };
+        UpdateMenuItemContainerItemDto: {
+            /**
+             * @description Id of a MenuItem entity. Represents the contained item.
+             * @example 1
+             */
+            containedMenuItemId?: number;
+            /**
+             * @description Id of a MenuItemSize entity. The size of the contained item
+             * @example 2
+             */
+            containedMenuItemSizeId?: number;
+            /**
+             * @description The amount of MenuItem/MenuItemSize combination
+             * @example 3
+             */
+            quantity?: number;
+        };
+        NestedMenuItemContainerItemDto: {
+            /**
+             * @description Determines if this dto is to update or create a resource
+             * @example create
+             * @enum {string}
+             */
+            mode: "create" | "update";
+            /**
+             * @description Id for MenuItemContainerItem entity when updating
+             * @example 1
+             */
+            id?: number;
+            /**
+             * @description CreateMenuItemContainerItemDto
+             * @example {
+             *       "parentContainerSizeId": 2,
+             *       "containedMenuItemId": 3,
+             *       "containedMenuItemSizeId": 4,
+             *       "quantity": 5
+             *     }
+             */
+            createDto?: components["schemas"]["CreateMenuItemContainerItemDto"];
+            /**
+             * @description UpdateMenuItemContainerItemDto
+             * @example {
+             *       "containedMenuItemId": 2,
+             *       "containedMenuItemSizeId": 3,
+             *       "quantity": 4
+             *     }
+             */
+            updateDto?: components["schemas"]["UpdateMenuItemContainerItemDto"];
+        };
+        CreateMenuItemContainerRuleDto: {
+            /**
+             * @description Id of the MenuItemContainerOptions entity. Pass this property when creating through the MenuItemContainerRule endpoint (rather than through the MenuItem endpoint)
+             * @example 1
+             */
+            parentContainerOptionsId?: number | null;
+            /**
+             * @description Id of a MenuItem entity that is a valid component
+             * @example 2
+             */
+            validMenuItemId: number;
+            /**
+             * @description Id of a MenuItemSize entity that is a valid size to the validMenuItem, and to the container
+             * @example [
+             *       3,
+             *       4
+             *     ]
+             */
+            validSizeIds: number[];
+        };
+        UpdateMenuItemContainerRuleDto: {
+            /**
+             * @description Id of a MenuItem entity that is a valid component
+             * @example 1
+             */
+            validMenuItemId?: number;
+            /**
+             * @description Id of a MenuItemSize entity that is a valid size to the validMenuItem, and to the container
+             * @example [
+             *       2,
+             *       3
+             *     ]
+             */
+            validSizeIds?: number[];
+        };
+        NestedMenuItemContainerRuleDto: {
+            /**
+             * @description Determines if this dto is to update or create a resource
+             * @example create
+             * @enum {string}
+             */
+            mode: "create" | "update";
+            /**
+             * @description Id for MenuItemContainerRule entity when updating
+             * @example 1
+             */
+            id?: number;
+            /**
+             * @description Create dto of a MenuItemContainerRule entity.
+             * @example {
+             *       "validMenuItemId": 1,
+             *       "validSizeIds": [
+             *         1,
+             *         2
+             *       ]
+             *     }
+             */
+            createDto?: components["schemas"]["CreateMenuItemContainerRuleDto"];
+            /**
+             * @description Update dto of a MenuItemContainerRule entity.
+             * @example {
+             *       "id": 1,
+             *       "dto": {
+             *         "validMenuItemId": 2,
+             *         "validSizeIds": [
+             *           3,
+             *           4
+             *         ]
+             *       }
+             *     }
+             */
+            updateDto?: components["schemas"]["UpdateMenuItemContainerRuleDto"];
+        };
+        CreateMenuItemContainerOptionsDto: {
+            /**
+             * @description Id of the MenuItem entity that the options apply to. Is required if sending DTO to menu-item-container-options endpoint. Is not required if sending DTO as a nested dto of a create menu-item request.
+             * @example 1
+             */
+            parentContainerMenuItemId?: number | null;
+            /**
+             * @description The list of MenuItems and their sizes that are allowed in the container
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "validMenuItemId": 2,
+             *           "validSizeIds": [
+             *             3,
+             *             4
+             *           ]
+             *         }
+             *       },
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "validMenuItemId": 5,
+             *           "validSizeIds": [
+             *             6,
+             *             7
+             *           ]
+             *         }
+             *       }
+             *     ]
+             */
+            containerRuleDtos: components["schemas"]["NestedMenuItemContainerRuleDto"][];
+            /**
+             * @description The total size of the container. When ordered, the summation of ordermenuitemcomponents have to equal this value.
+             * @example 8
+             */
+            validQuantity: number;
+        };
+        UpdateMenuItemContainerOptionsDto: {
+            /**
+             * @description The list of MenuItems and their sizes that are allowed in the container
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "validMenuItemId": 2,
+             *           "validSizeIds": [
+             *             3,
+             *             4
+             *           ]
+             *         }
+             *       },
+             *       {
+             *         "mode": "update",
+             *         "id": 1,
+             *         "updateDto": {
+             *           "id": 5,
+             *           "dto": {
+             *             "validMenuItemId": 6,
+             *             "validSizeIds": [
+             *               7,
+             *               8
+             *             ]
+             *           }
+             *         }
+             *       }
+             *     ]
+             */
+            containerRuleDtos?: components["schemas"]["NestedMenuItemContainerRuleDto"][];
+            /**
+             * @description The total size of the container. When ordered, the summation of OrderMenuItemComponents have to equal this value.
+             * @example 1
+             */
+            validQuantity?: number;
+        };
+        NestedMenuItemContainerOptionsDto: {
+            /**
+             * @description Determines if this dto is to update or create a resource
+             * @example create
+             * @enum {string}
+             */
+            mode: "create" | "update";
+            /**
+             * @description Id for MenuItemContainerOptions entity when updating
+             * @example 1
+             */
+            id?: number;
+            /**
+             * @description CreateMenuItemContainerOptionsDto
+             * @example {
+             *       "containerRuleDtos": [
+             *         {
+             *           "validMenuItemId": 2,
+             *           "validSizeIds": [
+             *             3,
+             *             4
+             *           ]
+             *         }
+             *       ],
+             *       "validQuantity": 5
+             *     }
+             */
+            createDto?: components["schemas"]["CreateMenuItemContainerOptionsDto"];
+            /**
+             * @description UpdateMenuItemContainerOptionsDto
+             * @example {
+             *       "id": 1,
+             *       "dto": {
+             *         "containerRuleDtos": [
+             *           1,
+             *           2
+             *         ],
+             *         "validQuantity": 3
+             *       }
+             *     }
+             */
+            updateDto?: components["schemas"]["UpdateMenuItemContainerOptionsDto"];
+        };
+        CreateMenuItemDto: {
+            /**
+             * @description Id of MenuItemCategory entity.
+             * @example 1
+             */
+            categoryId?: number | null;
+            /**
+             * @description Name of MenuItem entity.
+             * @example classic apple
+             */
+            itemName: string;
+            /**
+             * @description Id of MenuItem entity that is the vegan version of the referencing MenuItem.
+             * @example 2
+             */
+            veganOptionMenuId?: number | null;
+            /**
+             * @description Id of MenuItem entity that is the Take 'n Bake version of the referencing MenuItem.
+             * @example 3
+             */
+            takeNBakeOptionMenuId?: number | null;
+            /**
+             * @description Id of MenuItem entity that is the vegan Take 'n Bake version of the referencing MenuItem.
+             * @example 4
+             */
+            veganTakeNBakeOptionMenuId?: number;
+            /**
+             * @description Ids of MenuItemSize entities. Represents the sizes available for the referencing MenuItem.
+             * @example [
+             *       5,
+             *       6
+             *     ]
+             */
+            validSizeIds: number[];
+            /**
+             * @description Is Pie of the Month, monthly rotating special, relevant for Pie baking lists.
+             * @example false
+             */
+            isPOTM?: boolean;
+            /**
+             * @description If pie requires parbaked shells
+             * @example false
+             */
+            isParbake?: boolean | null;
+            /**
+             * @description Array of CreateMenutItemContainerItemDtos
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "parentContainerSizeId": 1,
+             *           "containedMenuItemId": 2,
+             *           "containedMenuItemSizeId": 3,
+             *           "quantity": 4
+             *         }
+             *       }
+             *     ]
+             */
+            definedContainerItemDtos?: components["schemas"]["NestedMenuItemContainerItemDto"][];
+            /**
+             * @description options for the menuItem if it serves as a container to other items. Sets rules like valid items, sizes, and quantity of the container.
+             * @example {
+             *       "mode": "create",
+             *       "createDto": {
+             *         "containerRuleDtos": [
+             *           {
+             *             "mode": "create",
+             *             "createDto": {
+             *               "validMenuItemId": 5,
+             *               "validSizeIds": [
+             *                 6,
+             *                 7
+             *               ]
+             *             }
+             *           },
+             *           {
+             *             "mode": "create",
+             *             "createDto": {
+             *               "validMenuItemId": 8,
+             *               "validSizeIds": [
+             *                 9,
+             *                 10
+             *               ]
+             *             }
+             *           }
+             *         ],
+             *         "validQuantity": 11
+             *       }
+             *     }
+             */
+            containerOptionDto?: components["schemas"]["NestedMenuItemContainerOptionsDto"];
+        };
+        UpdateMenuItemDto: {
+            /**
+             * @description Id of MenuItemCategory entity. Pass a null value to remove category
+             * @example 1
+             */
+            categoryId?: number | null;
+            /**
+             * @description Name of MenuItem entity.
+             * @example box of 6 muffins
+             */
+            itemName?: string | null;
+            /**
+             * @description Id of MenuItem entity that is the vegan version of the referencing MenuItem. Pass a null value to remove vegan option
+             * @example 2
+             */
+            veganOptionMenuId?: number | null;
+            /**
+             * @description Id of MenuItem entity that is the Take 'n Bake version of the referencing MenuItem. Pass a null value to remove take n bake option
+             * @example 3
+             */
+            takeNBakeOptionMenuId?: number | null;
+            /**
+             * @description Id of MenuItem entity that is the vegan Take 'n Bake version of the referencing MenuItem. Pass a null value to remove vegan take n bake option
+             * @example 4
+             */
+            veganTakeNBakeOptionMenuId?: number | null;
+            /**
+             * @description Ids of MenuItemSize entities. Represents the sizes available for the referencing MenuItem.
+             * @example [
+             *       5,
+             *       6
+             *     ]
+             */
+            validSizeIds?: number[];
+            /**
+             * @description Is Pie of the Month, monthly rotating special, relevant for Pie baking lists.
+             * @example false
+             */
+            isPOTM?: boolean | null;
+            /**
+             * @description Pie requires parbaked shells
+             * @example false
+             */
+            isParbake?: boolean | null;
+            /**
+             * @description Array of CreateChildMenutItemContainerItemDtos. Child dtos are used when creating a parent with child entities. Pass a null value to remove defined container
+             * @example [
+             *       {
+             *         "mode": "update",
+             *         "id": 1,
+             *         "updateDto": {
+             *           "containedMenuItemId": 6,
+             *           "containedMenuItemSizeId": 7,
+             *           "quantity": 8
+             *         }
+             *       },
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "containedMenuItemId": 6,
+             *           "containedMenuItemSizeId": 7,
+             *           "quantity": 8
+             *         }
+             *       }
+             *     ]
+             */
+            definedContainerItemDtos?: components["schemas"]["NestedMenuItemContainerItemDto"][];
+            /**
+             * @description options for the menuItem if it serves as a container to other items. Sets rules like valid items and item sizes, and quantity of the container. Pass a null value to remove container options
+             * @example {
+             *       "mode": "update",
+             *       "id": 1,
+             *       "updateDto": {
+             *         "containerRuleDtos": [
+             *           {
+             *             "validMenuItemId": 5,
+             *             "validSizeIds": [
+             *               6,
+             *               7
+             *             ]
+             *           }
+             *         ],
+             *         "id": 8,
+             *         "validMenuItemId": 9,
+             *         "validSizeIds": [
+             *           10,
+             *           11
+             *         ],
+             *         "validQuantity": 12
+             *       }
+             *     }
+             */
+            containerOptionDto?: components["schemas"]["NestedMenuItemContainerOptionsDto"];
+        };
         OrderContainerItem: {
             /**
              * @description The unique identifier of the entity
@@ -1735,8 +3164,8 @@ export interface components {
              *       "id": 1,
              *       "orderCategory": {},
              *       "recipient": "alberto",
-             *       "createdAt": "2025-08-10T22:43:36.145Z",
-             *       "updatedAt": "2025-08-10T22:43:36.145Z",
+             *       "createdAt": "2025-08-24T18:50:57.318Z",
+             *       "updatedAt": "2025-08-24T18:50:57.318Z",
              *       "fulfilllmentType": "delivery",
              *       "fulfillmentContactName": "not alberto",
              *       "deliveryAddress": "123 main st",
@@ -1976,8 +3405,8 @@ export interface components {
              *         "id": 1,
              *         "orderCategory": {},
              *         "recipient": "alberto",
-             *         "createdAt": "2025-08-10T22:43:36.145Z",
-             *         "updatedAt": "2025-08-10T22:43:36.145Z",
+             *         "createdAt": "2025-08-24T18:50:57.318Z",
+             *         "updatedAt": "2025-08-24T18:50:57.318Z",
              *         "fulfilllmentType": "delivery",
              *         "fulfillmentContactName": "not alberto",
              *         "deliveryAddress": "123 main st",
@@ -2021,126 +3450,6 @@ export interface components {
              * @example 5
              */
             quantity: number;
-        };
-        CreateOrderMenuItemDto: {
-            /**
-             * @description Id of Order entity the OrderMenuItem belongs to. Is required if sending DTO to order-menu-item endpoint. Is not required if sending DTO as a nested dto of a create order request.
-             * @example 1
-             */
-            orderId?: number | null;
-            /**
-             * @description Id of MenuItem entity being ordered.
-             * @example 2
-             */
-            menuItemId: number;
-            /**
-             * @description Id of the MenuItemSize entity. Must be valid size for the MenuItem being ordered.
-             * @example 3
-             */
-            menuItemSizeId: number;
-            /** @description Amount being ordered. */
-            quantity: number;
-            /**
-             * @description Dtos when creating an OrderMenuItem entity that is a container for a list of MenuItem
-             * @example [
-             *       {
-             *         "parentContainerMenuItemId": 10,
-             *         "containedMenuItemId": 4,
-             *         "containedMenuItemSizeId": 5,
-             *         "quantity": 6
-             *       },
-             *       {
-             *         "parentContainerMenuItemId": 10,
-             *         "containedMenuItemId": 7,
-             *         "containedMenuItemSizeId": 8,
-             *         "quantity": 9
-             *       }
-             *     ]
-             */
-            orderedItemContainerDtos?: components["schemas"]["CreateOrderContainerItemDto"][];
-        };
-        CreateOrderDto: {
-            /**
-             * @description Id of OrderType entity.
-             * @example 1
-             */
-            orderCategoryId: number;
-            /**
-             * @description Name of the owner of the order
-             * @example John Smith
-             */
-            recipient: string;
-            /**
-             * @description Name of who is picking up the order or reciving the delivery
-             * @example Jane Doe
-             */
-            fulfillmentContactName?: string | null;
-            /**
-             * Format: date-time
-             * @description Date the order is to be available or delivered.
-             * @example 2025-06-08T20:26:45.883Z
-             */
-            fulfillmentDate: string;
-            /**
-             * @description Method of Order's dispersal.
-             * @example delivery
-             */
-            fulfillmentType: string;
-            /**
-             * @description for delivery contact information
-             * @example 123 main st
-             */
-            deliveryAddress?: string | null;
-            /**
-             * @description for delivery contact information
-             * @example 1234568
-             */
-            phoneNumber?: string | null;
-            /**
-             * Format: email
-             * @description for delivery contact information
-             * @example email@email.com
-             */
-            email?: string | null;
-            /**
-             * @description special instruction for order
-             * @example note information
-             */
-            note?: string | null;
-            /**
-             * @description A frozen order is inactive and is not included for typical buisness logic opeations. Not included in aggregates or reports.
-             * @example false
-             */
-            isFrozen?: boolean | null;
-            /**
-             * @description Is true if the order occurs on a weekly basis.
-             * @example true
-             */
-            isWeekly?: boolean | null;
-            /**
-             * @description If is weekly, is the day of the week the order is fulfilled
-             * @example sunday
-             */
-            weeklyFulfillment?: string | null;
-            /**
-             * @description An array of CreateOrderMenuItemDtos.
-             * @example [
-             *       {
-             *         "menuItemId": 10,
-             *         "menuItemSizeId": 2,
-             *         "quantity": 3,
-             *         "orderedItemContainerDtos": [
-             *           {
-             *             "parentContainerMenuItemId": 10,
-             *             "containedMenuItemId": 4,
-             *             "containedMenuItemSizeId": 5,
-             *             "quantity": 6
-             *           }
-             *         ]
-             *       }
-             *     ]
-             */
-            orderedMenuItemDtos: components["schemas"]["CreateOrderMenuItemDto"][];
         };
         UpdateOrderContainerItemDto: {
             /**
@@ -2196,6 +3505,49 @@ export interface components {
              *     }
              */
             updateDto?: components["schemas"]["UpdateOrderContainerItemDto"];
+        };
+        CreateOrderMenuItemDto: {
+            /**
+             * @description Id of Order entity the OrderMenuItem belongs to. Is required if sending DTO to order-menu-item endpoint. Is not required if sending DTO as a nested dto of a create order request.
+             * @example 1
+             */
+            orderId?: number | null;
+            /**
+             * @description Id of MenuItem entity being ordered.
+             * @example 2
+             */
+            menuItemId: number;
+            /**
+             * @description Id of the MenuItemSize entity. Must be valid size for the MenuItem being ordered.
+             * @example 3
+             */
+            menuItemSizeId: number;
+            /** @description Amount being ordered. */
+            quantity: number;
+            /**
+             * @description Dtos when creating an OrderMenuItem entity that is a container for a list of MenuItem
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "parentContainerMenuItemId": 10,
+             *           "containedMenuItemId": 4,
+             *           "containedMenuItemSizeId": 5,
+             *           "quantity": 6
+             *         }
+             *       },
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "parentContainerMenuItemId": 10,
+             *           "containedMenuItemId": 7,
+             *           "containedMenuItemSizeId": 8,
+             *           "quantity": 9
+             *         }
+             *       }
+             *     ]
+             */
+            orderedItemContainerDtos?: components["schemas"]["NestedOrderContainerItemDto"][];
         };
         UpdateOrderMenuItemDto: {
             /**
@@ -2289,6 +3641,92 @@ export interface components {
              *     }
              */
             updateDto?: components["schemas"]["UpdateOrderMenuItemDto"];
+        };
+        CreateOrderDto: {
+            /**
+             * @description Id of OrderType entity.
+             * @example 1
+             */
+            orderCategoryId: number;
+            /**
+             * @description Name of the owner of the order
+             * @example John Smith
+             */
+            recipient: string;
+            /**
+             * @description Name of who is picking up the order or reciving the delivery
+             * @example Jane Doe
+             */
+            fulfillmentContactName?: string | null;
+            /**
+             * Format: date-time
+             * @description Date the order is to be available or delivered.
+             * @example 2025-06-08T20:26:45.883Z
+             */
+            fulfillmentDate: string;
+            /**
+             * @description Method of Order's dispersal.
+             * @example delivery
+             */
+            fulfillmentType: string;
+            /**
+             * @description for delivery contact information
+             * @example 123 main st
+             */
+            deliveryAddress?: string | null;
+            /**
+             * @description for delivery contact information
+             * @example 1234568
+             */
+            phoneNumber?: string | null;
+            /**
+             * Format: email
+             * @description for delivery contact information
+             * @example email@email.com
+             */
+            email?: string | null;
+            /**
+             * @description special instruction for order
+             * @example note information
+             */
+            note?: string | null;
+            /**
+             * @description A frozen order is inactive and is not included for typical buisness logic opeations. Not included in aggregates or reports.
+             * @example false
+             */
+            isFrozen?: boolean | null;
+            /**
+             * @description Is true if the order occurs on a weekly basis.
+             * @example true
+             */
+            isWeekly?: boolean | null;
+            /**
+             * @description If is weekly, is the day of the week the order is fulfilled
+             * @example sunday
+             */
+            weeklyFulfillment?: string | null;
+            /**
+             * @description An array of CreateOrderMenuItemDtos.
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "menuItemId": 10,
+             *           "menuItemSizeId": 2,
+             *           "quantity": 3,
+             *           "orderedItemContainerDtos": [
+             *             {
+             *               "parentContainerMenuItemId": 10,
+             *               "containedMenuItemId": 4,
+             *               "containedMenuItemSizeId": 5,
+             *               "quantity": 6
+             *             }
+             *           ]
+             *         }
+             *       }
+             *     ]
+             */
+            orderedMenuItemDtos: components["schemas"]["NestedOrderMenuItemDto"][];
         };
         UpdateOrderDto: {
             /**
@@ -2393,1642 +3831,6 @@ export interface components {
              * @example Wholesale
              */
             categoryName?: string;
-        };
-        CreateMenuItemCategoryDto: {
-            /**
-             * @description Name of the MenuItemCategory.
-             * @example Pastry
-             */
-            categoryName: string;
-        };
-        UpdateMenuItemCategoryDto: {
-            /**
-             * @description Name of the MenuItemCategory.
-             * @example Pie
-             */
-            categoryName?: string;
-        };
-        CreateMenuItemSizeDto: {
-            /**
-             * @description Name of MenuItemSize entity.
-             * @example medium
-             */
-            sizeName: string;
-        };
-        UpdateMenuItemSizeDto: {
-            /**
-             * @description Name of MenuItemSize entity.
-             * @example medium
-             */
-            sizeName?: string;
-        };
-        CreateMenuItemContainerItemDto: {
-            /**
-             * @description Id of a MenuItem entity, the parent container to the child MenuItem component. Is required if sending DTO to menu-item-container-item endpoint. Is not required if sending DTO as a nested dto of a create menu-item request.
-             * @example 1
-             */
-            parentContainerId?: number | null;
-            /**
-             * @description Id of a MenuItemSize entity of the parent container
-             * @example 2
-             */
-            parentContainerSizeId: number;
-            /**
-             * @description Id of a MenuItem entity. Represents the contained MenuItem item.
-             * @example 3
-             */
-            containedMenuItemId: number;
-            /**
-             * @description Id of a MenuItemSize entity. The size of the contained item
-             * @example 4
-             */
-            containedMenuItemSizeId: number;
-            /**
-             * @description The amount of MenuItem/MenuItemSize combination
-             * @example 5
-             */
-            quantity: number;
-        };
-        CreateMenuItemContainerRuleDto: {
-            /**
-             * @description Id of the MenuItemContainerOptions entity. Pass this property when creating through the MenuItemContainerRule endpoint (rather than through the MenuItem endpoint)
-             * @example 1
-             */
-            parentContainerOptionsId?: number | null;
-            /**
-             * @description Id of a MenuItem entity that is a valid component
-             * @example 2
-             */
-            validMenuItemId: number;
-            /**
-             * @description Id of a MenuItemSize entity that is a valid size to the validMenuItem, and to the container
-             * @example [
-             *       3,
-             *       4
-             *     ]
-             */
-            validSizeIds: number[];
-        };
-        CreateMenuItemContainerOptionsDto: {
-            /**
-             * @description Id of the MenuItem entity that the options apply to. Is required if sending DTO to menu-item-container-options endpoint. Is not required if sending DTO as a nested dto of a create menu-item request.
-             * @example 1
-             */
-            parentContainerMenuItemId?: number | null;
-            /**
-             * @description The list of MenuItems and their sizes that are allowed in the container
-             * @example [
-             *       {
-             *         "validMenuItemId": 2,
-             *         "validSizeIds": [
-             *           3,
-             *           4
-             *         ]
-             *       },
-             *       {
-             *         "validMenuItemId": 5,
-             *         "validSizeIds": [
-             *           6,
-             *           7
-             *         ]
-             *       }
-             *     ]
-             */
-            containerRuleDtos: components["schemas"]["CreateMenuItemContainerRuleDto"][];
-            /**
-             * @description The total size of the container. When ordered, the summation of ordermenuitemcomponents have to equal this value.
-             * @example 8
-             */
-            validQuantity: number;
-        };
-        CreateMenuItemDto: {
-            /**
-             * @description Id of MenuItemCategory entity.
-             * @example 1
-             */
-            categoryId?: number | null;
-            /**
-             * @description Name of MenuItem entity.
-             * @example classic apple
-             */
-            itemName: string;
-            /**
-             * @description Id of MenuItem entity that is the vegan version of the referencing MenuItem.
-             * @example 2
-             */
-            veganOptionMenuId?: number | null;
-            /**
-             * @description Id of MenuItem entity that is the Take 'n Bake version of the referencing MenuItem.
-             * @example 3
-             */
-            takeNBakeOptionMenuId?: number | null;
-            /**
-             * @description Id of MenuItem entity that is the vegan Take 'n Bake version of the referencing MenuItem.
-             * @example 4
-             */
-            veganTakeNBakeOptionMenuId?: number;
-            /**
-             * @description Ids of MenuItemSize entities. Represents the sizes available for the referencing MenuItem.
-             * @example [
-             *       5,
-             *       6
-             *     ]
-             */
-            validSizeIds: number[];
-            /**
-             * @description Is Pie of the Month, monthly rotating special, relevant for Pie baking lists.
-             * @example false
-             */
-            isPOTM?: boolean;
-            /**
-             * @description If pie requires parbaked shells
-             * @example false
-             */
-            isParbake?: boolean | null;
-            /**
-             * @description Array of CreateMenutItemContainerItemDtos
-             * @example [
-             *       {
-             *         "parentContainerSizeId": 1,
-             *         "containedMenuItemId": 2,
-             *         "containedMenuItemSizeId": 3,
-             *         "quantity": 4
-             *       }
-             *     ]
-             */
-            definedContainerItemDtos?: components["schemas"]["CreateMenuItemContainerItemDto"][];
-            /**
-             * @description options for the menuItem if it serves as a container to other items. Sets rules like valid items, sizes, and quantity of the container.
-             * @example {
-             *       "containerRuleDtos": [
-             *         {
-             *           "mode": "create",
-             *           "validMenuItemId": 5,
-             *           "validSizeIds": [
-             *             6,
-             *             7
-             *           ]
-             *         },
-             *         {
-             *           "mode": "create",
-             *           "validMenuItemId": 8,
-             *           "validSizeIds": [
-             *             9,
-             *             10
-             *           ]
-             *         }
-             *       ],
-             *       "validQuantity": 11
-             *     }
-             */
-            containerOptionDto?: components["schemas"]["CreateMenuItemContainerOptionsDto"];
-        };
-        UpdateMenuItemContainerItemDto: {
-            /**
-             * @description Id of a MenuItem entity. Represents the contained item.
-             * @example 1
-             */
-            containedMenuItemId?: number;
-            /**
-             * @description Id of a MenuItemSize entity. The size of the contained item
-             * @example 2
-             */
-            containedMenuItemSizeId?: number;
-            /**
-             * @description The amount of MenuItem/MenuItemSize combination
-             * @example 3
-             */
-            quantity?: number;
-        };
-        NestedMenuItemContainerItemDto: {
-            /**
-             * @description Determines if this dto is to update or create a resource
-             * @example create
-             * @enum {string}
-             */
-            mode: "create" | "update";
-            /**
-             * @description Id for MenuItemContainerItem entity when updating
-             * @example 1
-             */
-            id?: number;
-            /**
-             * @description CreateMenuItemContainerItemDto
-             * @example {
-             *       "parentContainerSizeId": 2,
-             *       "containedMenuItemId": 3,
-             *       "containedMenuItemSizeId": 4,
-             *       "quantity": 5
-             *     }
-             */
-            createDto?: components["schemas"]["CreateMenuItemContainerItemDto"];
-            /**
-             * @description UpdateMenuItemContainerItemDto
-             * @example {
-             *       "containedMenuItemId": 2,
-             *       "containedMenuItemSizeId": 3,
-             *       "quantity": 4
-             *     }
-             */
-            updateDto?: components["schemas"]["UpdateMenuItemContainerItemDto"];
-        };
-        UpdateMenuItemContainerRuleDto: {
-            /**
-             * @description Id of a MenuItem entity that is a valid component
-             * @example 1
-             */
-            validMenuItemId?: number;
-            /**
-             * @description Id of a MenuItemSize entity that is a valid size to the validMenuItem, and to the container
-             * @example [
-             *       2,
-             *       3
-             *     ]
-             */
-            validSizeIds?: number[];
-        };
-        NestedMenuItemContainerRuleDto: {
-            /**
-             * @description Determines if this dto is to update or create a resource
-             * @example create
-             * @enum {string}
-             */
-            mode: "create" | "update";
-            /**
-             * @description Id for MenuItemContainerRule entity when updating
-             * @example 1
-             */
-            id?: number;
-            /**
-             * @description Create dto of a MenuItemContainerRule entity.
-             * @example {
-             *       "validMenuItemId": 1,
-             *       "validSizeIds": [
-             *         1,
-             *         2
-             *       ]
-             *     }
-             */
-            createDto?: components["schemas"]["CreateMenuItemContainerRuleDto"];
-            /**
-             * @description Update dto of a MenuItemContainerRule entity.
-             * @example {
-             *       "id": 1,
-             *       "dto": {
-             *         "validMenuItemId": 2,
-             *         "validSizeIds": [
-             *           3,
-             *           4
-             *         ]
-             *       }
-             *     }
-             */
-            updateDto?: components["schemas"]["UpdateMenuItemContainerRuleDto"];
-        };
-        UpdateMenuItemContainerOptionsDto: {
-            /**
-             * @description The list of MenuItems and their sizes that are allowed in the container
-             * @example [
-             *       {
-             *         "mode": "create",
-             *         "createDto": {
-             *           "validMenuItemId": 2,
-             *           "validSizeIds": [
-             *             3,
-             *             4
-             *           ]
-             *         }
-             *       },
-             *       {
-             *         "mode": "update",
-             *         "id": 1,
-             *         "updateDto": {
-             *           "id": 5,
-             *           "dto": {
-             *             "validMenuItemId": 6,
-             *             "validSizeIds": [
-             *               7,
-             *               8
-             *             ]
-             *           }
-             *         }
-             *       }
-             *     ]
-             */
-            containerRuleDtos?: components["schemas"]["NestedMenuItemContainerRuleDto"][];
-            /**
-             * @description The total size of the container. When ordered, the summation of OrderMenuItemComponents have to equal this value.
-             * @example 1
-             */
-            validQuantity?: number;
-        };
-        NestedMenuItemContainerOptionsDto: {
-            /**
-             * @description Determines if this dto is to update or create a resource
-             * @example create
-             * @enum {string}
-             */
-            mode: "create" | "update";
-            /**
-             * @description Id for MenuItemContainerOptions entity when updating
-             * @example 1
-             */
-            id?: number;
-            /**
-             * @description CreateMenuItemContainerOptionsDto
-             * @example {
-             *       "containerRuleDtos": [
-             *         {
-             *           "validMenuItemId": 2,
-             *           "validSizeIds": [
-             *             3,
-             *             4
-             *           ]
-             *         }
-             *       ],
-             *       "validQuantity": 5
-             *     }
-             */
-            createDto?: components["schemas"]["CreateMenuItemContainerOptionsDto"];
-            /**
-             * @description UpdateMenuItemContainerOptionsDto
-             * @example {
-             *       "id": 1,
-             *       "dto": {
-             *         "containerRuleDtos": [
-             *           1,
-             *           2
-             *         ],
-             *         "validQuantity": 3
-             *       }
-             *     }
-             */
-            updateDto?: components["schemas"]["UpdateMenuItemContainerOptionsDto"];
-        };
-        UpdateMenuItemDto: {
-            /**
-             * @description Id of MenuItemCategory entity. Pass a null value to remove category
-             * @example 1
-             */
-            categoryId?: number | null;
-            /**
-             * @description Name of MenuItem entity.
-             * @example box of 6 muffins
-             */
-            itemName?: string | null;
-            /**
-             * @description Id of MenuItem entity that is the vegan version of the referencing MenuItem. Pass a null value to remove vegan option
-             * @example 2
-             */
-            veganOptionMenuId?: number | null;
-            /**
-             * @description Id of MenuItem entity that is the Take 'n Bake version of the referencing MenuItem. Pass a null value to remove take n bake option
-             * @example 3
-             */
-            takeNBakeOptionMenuId?: number | null;
-            /**
-             * @description Id of MenuItem entity that is the vegan Take 'n Bake version of the referencing MenuItem. Pass a null value to remove vegan take n bake option
-             * @example 4
-             */
-            veganTakeNBakeOptionMenuId?: number | null;
-            /**
-             * @description Ids of MenuItemSize entities. Represents the sizes available for the referencing MenuItem.
-             * @example [
-             *       5,
-             *       6
-             *     ]
-             */
-            validSizeIds?: number[];
-            /**
-             * @description Is Pie of the Month, monthly rotating special, relevant for Pie baking lists.
-             * @example false
-             */
-            isPOTM?: boolean | null;
-            /**
-             * @description Pie requires parbaked shells
-             * @example false
-             */
-            isParbake?: boolean | null;
-            /**
-             * @description Array of CreateChildMenutItemContainerItemDtos. Child dtos are used when creating a parent with child entities. Pass a null value to remove defined container
-             * @example [
-             *       {
-             *         "mode": "update",
-             *         "id": 1,
-             *         "updateDto": {
-             *           "containedMenuItemId": 6,
-             *           "containedMenuItemSizeId": 7,
-             *           "quantity": 8
-             *         }
-             *       },
-             *       {
-             *         "mode": "create",
-             *         "createDto": {
-             *           "containedMenuItemId": 6,
-             *           "containedMenuItemSizeId": 7,
-             *           "quantity": 8
-             *         }
-             *       }
-             *     ]
-             */
-            definedContainerItemDtos?: components["schemas"]["NestedMenuItemContainerItemDto"][];
-            /**
-             * @description options for the menuItem if it serves as a container to other items. Sets rules like valid items and item sizes, and quantity of the container. Pass a null value to remove container options
-             * @example {
-             *       "mode": "update",
-             *       "id": 1,
-             *       "updateDto": {
-             *         "containerRuleDtos": [
-             *           {
-             *             "validMenuItemId": 5,
-             *             "validSizeIds": [
-             *               6,
-             *               7
-             *             ]
-             *           }
-             *         ],
-             *         "id": 8,
-             *         "validMenuItemId": 9,
-             *         "validSizeIds": [
-             *           10,
-             *           11
-             *         ],
-             *         "validQuantity": 12
-             *       }
-             *     }
-             */
-            containerOptionDto?: components["schemas"]["NestedMenuItemContainerOptionsDto"];
-        };
-        Template: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description Name of the template
-             * @example Spring Pies
-             */
-            templateName: string;
-            /**
-             * @description Differentiates whether the template is for pie products or not.
-             * @example true
-             */
-            isPie: boolean;
-            /**
-             * @description A list of template items representing the rows of the printed template
-             * @example [
-             *       {
-             *         "id": 1,
-             *         "displayName": "CLAPPLE",
-             *         "menuItem": {
-             *           "id": 1,
-             *           "itemname": "Classic Apple",
-             *           "category": {},
-             *           "validSizes": [
-             *             {
-             *               "id": 1,
-             *               "name": "medium"
-             *             }
-             *           ],
-             *           "definedContainerItems": [
-             *             {}
-             *           ],
-             *           "containerOptions": {}
-             *         },
-             *         "tablePosIndex": 0,
-             *         "parentTemplate": {}
-             *       }
-             *     ]
-             */
-            templateItems: components["schemas"]["TemplateMenuItem"][];
-        };
-        TemplateMenuItem: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description Name to be printed on document representing the MenuItem
-             * @example CLAPPLE
-             */
-            displayName: string;
-            /**
-             * @description The item being represented in the template item (as a row on the template)
-             * @example {
-             *       "id": 1,
-             *       "itemname": "Classic Apple",
-             *       "category": {},
-             *       "validSizes": [
-             *         {
-             *           "id": 1,
-             *           "name": "medium"
-             *         }
-             *       ],
-             *       "definedContainerItems": [
-             *         {}
-             *       ],
-             *       "containerOptions": {}
-             *     }
-             */
-            menuItem: components["schemas"]["MenuItem"];
-            /**
-             * @description The index specifying the row order of this template item on the template (0 being the first row at the top ignoring the header row)
-             * @example 0
-             */
-            tablePosIndex: number;
-            /**
-             * @description The template this template item is for
-             * @example {
-             *       "id": 1,
-             *       "templateName": "Summer Pies",
-             *       "isPie": true,
-             *       "templateItems": [
-             *         {}
-             *       ]
-             *     }
-             */
-            parentTemplate: components["schemas"]["Template"];
-        };
-        CreateTemplateMenuItemDto: {
-            /**
-             * @description Name to be used on the baking list representing the referenced MenuItem.
-             * @example CBP
-             */
-            displayName: string;
-            /**
-             * @description Id of the MenuItem entity being displayed on the Template.
-             * @example 1
-             */
-            menuItemId: number;
-            /**
-             * @description The row position of the TemplateMenuItem on the parent Template.
-             * @example 0
-             */
-            tablePosIndex: number;
-            /**
-             * @description Id of the parent Template entity. Is required if sending DTO to template-menu-item endpoint. Is not required if sending DTO as a nested dto of a create template request.
-             * @example 2
-             */
-            templateId?: number | null;
-        };
-        CreateTemplateDto: {
-            /**
-             * @description Name of the Template entity.
-             * @example Summer Pies
-             */
-            templateName: string;
-            /**
-             * @description If the template displays a list of pies. Templates display either Pies or Pastries.
-             * @example false
-             */
-            isPie?: boolean;
-            /**
-             * @description Array of CreateChildTemplateMenuItemDtos, child dtos are used when creating a Template entity with child TemplateMenuItem entites.
-             * @example [
-             *       {
-             *         "mode": "create",
-             *         "displayName": "CLAPPLE",
-             *         "menuItemId": 1,
-             *         "tablePosIndex": 0
-             *       },
-             *       {
-             *         "mode": "create",
-             *         "displayName": "MIX",
-             *         "menuItemId": 2,
-             *         "tablePosIndex": 1
-             *       }
-             *     ]
-             */
-            templateItemDtos?: components["schemas"]["CreateTemplateMenuItemDto"][];
-        };
-        UpdateTemplateMenuItemDto: {
-            /**
-             * @description Name to be used on the baking list representing the referenced MenuItem.
-             * @example POTM
-             */
-            displayName?: string;
-            /**
-             * @description Id of the MenuItem entity being displayed on the Template.
-             * @example 1
-             */
-            menuItemId?: number;
-            /**
-             * @description The row position of the TemplateMenuItem on the parent Template.
-             * @example 2
-             */
-            tablePosIndex?: number;
-            /**
-             * @description Id of the parent Template entity.
-             * @example 3
-             */
-            templateId?: number;
-        };
-        NestedTemplateMenuItemDto: {
-            /**
-             * @description Determines if this dto is to update or create a resource
-             * @example create
-             * @enum {string}
-             */
-            mode: "create" | "update";
-            /**
-             * @description Id for TemplateMenuItem entity when updating
-             * @example 1
-             */
-            id?: number;
-            /**
-             * @description Create dto of a TemplateMenuItem entity.
-             * @example {
-             *       "displayName": "CLAPPLE",
-             *       "menuItemId": 1,
-             *       "tablePosIndex": 0,
-             *       "templateId": 1
-             *     }
-             */
-            createDto?: components["schemas"]["CreateTemplateMenuItemDto"];
-            /**
-             * @description Update dto of a TemplateMenuItem entity.
-             * @example {
-             *       "displayName": "CLAPPLE",
-             *       "menuItemId": 1,
-             *       "tablePosIndex": 0
-             *     }
-             */
-            updateDto?: components["schemas"]["UpdateTemplateMenuItemDto"];
-        };
-        UpdateTemplateDto: {
-            /**
-             * @description Name of the Template entity.
-             * @example Spring Pastries
-             */
-            templateName?: string;
-            /**
-             * @description If the template displays a list of pies. Templates display either Pies or Pastries.
-             * @example false
-             */
-            isPie?: boolean;
-            /**
-             * @description Mixed array of CreateChildTemplateMenuItemDtos and UpdateChildTemplateMenuItemDto, child dtos are used when updating a Template entity with created/updated child TemplateMenuItem entites.
-             * @example [
-             *       {
-             *         "mode": "create",
-             *         "createDto": {
-             *           "displayName": "CLAPPLE",
-             *           "menuItemId": 1,
-             *           "tablePosIndex": 0
-             *         }
-             *       },
-             *       {
-             *         "mode": "update",
-             *         "id": 3,
-             *         "updateDto": {
-             *           "displayName": "MIX",
-             *           "menuItemId": 2,
-             *           "tablePosIndex": 1
-             *         }
-             *       }
-             *     ]
-             */
-            templateItemDtos?: components["schemas"]["NestedTemplateMenuItemDto"][];
-        };
-        LabelType: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description Name of the label type
-             * @example 4x2
-             */
-            labelTypeName: string;
-            /**
-             * @description Length of the label in hundreths of an inch
-             * @example 400
-             */
-            labelTypeLength: number;
-            /**
-             * @description Width of the label in hundreths of an inch
-             * @example 200
-             */
-            labelTypeWidth: number;
-        };
-        Label: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description The MenuItem this label is for
-             * @example {
-             *       "id": 1,
-             *       "itemname": "Classic Apple",
-             *       "category": {},
-             *       "validSizes": [
-             *         {
-             *           "id": 1,
-             *           "name": "medium"
-             *         }
-             *       ],
-             *       "definedContainerItems": [
-             *         {}
-             *       ],
-             *       "containerOptions": {}
-             *     }
-             */
-            menuItem: components["schemas"]["MenuItem"];
-            /**
-             * @description URL path to the stored image file
-             * @example http://toMyImages.gov
-             */
-            imageUrl: string;
-            /**
-             * @description The label type describing size characteristics
-             * @example {
-             *       "id": 1,
-             *       "labelTypeName": "4x2",
-             *       "labelTypeLength": 400,
-             *       "labelTypeWidth": 200
-             *     }
-             */
-            labelType: components["schemas"]["LabelType"];
-        };
-        CreateLabelDto: {
-            /**
-             * @description Id of MenuItem entity.
-             * @example 1
-             */
-            menuItemId: number;
-            /**
-             * @description URL to image on offsite storage.
-             * @example label/url.com
-             */
-            imageUrl: string;
-            /**
-             * @description Id of LabelType entity.
-             * @example 2
-             */
-            labelTypeId: number;
-        };
-        UpdateLabelDto: {
-            /**
-             * @description Id of MenuItem entity.
-             * @example 1
-             */
-            menuItemId?: number;
-            /**
-             * @description URL to image on offsite storage.
-             * @example url/image.com
-             */
-            imageUrl?: string;
-            /**
-             * @description Id of LabelType entity.
-             * @example 2
-             */
-            labelTypeId?: number;
-        };
-        CreateLabelTypeDto: {
-            /**
-             * @description Name of the LabelType entity.
-             * @example 4x2
-             */
-            labelTypeName: string;
-            /**
-             * @description The length of the label type in hundreths of an inch
-             * @example 400
-             */
-            labelTypeLength: number;
-            /**
-             * @description The length of the label type in hundreths of an inch
-             * @example 200
-             */
-            labelTypeWidth: number;
-        };
-        UpdateLabelTypeDto: {
-            /**
-             * @description Name of the LabelType entity.
-             * @example 2x1
-             */
-            labelTypeName?: string;
-            /**
-             * @description The length of the label type in hundreths of an inch
-             * @example 200
-             */
-            labelTypeLength?: number;
-            /**
-             * @description The length of the label type in hundreths of an inch
-             * @example 100
-             */
-            labelTypeWidth?: number;
-        };
-        InventoryArea: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description The name of the area
-             * @example dry storage
-             */
-            areaName: string;
-            /**
-             * @description A list of inventory counts performed within the area
-             * @example {
-             *       "id": 1,
-             *       "countDate": "2025-08-10T22:43:36.098Z",
-             *       "inventoryArea": {},
-             *       "countedItems": [
-             *         {}
-             *       ]
-             *     }
-             */
-            inventoryCounts: components["schemas"]["InventoryAreaCount"][];
-        };
-        InventoryItemCategory: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description Name of the category
-             * @example Produce
-             */
-            categoryName: string;
-            /**
-             * @description List of items referencing the category instance
-             * @example [
-             *       {
-             *         "id": 1,
-             *         "itemName": "flour",
-             *         "category": {},
-             *         "vendor": {},
-             *         "itemSizes": [
-             *           {}
-             *         ]
-             *       }
-             *     ]
-             */
-            categoryItems: components["schemas"]["InventoryItem"][];
-        };
-        InventoryItemVendor: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description Name of the vendor
-             * @example Dollar Tree
-             */
-            vendorName: string;
-            /**
-             * @description InventoryItems from the vendor
-             * @example [
-             *       {
-             *         "id": 1,
-             *         "itemName": "flour",
-             *         "category": {},
-             *         "vendor": {},
-             *         "itemSizes": [
-             *           {}
-             *         ]
-             *       }
-             *     ]
-             */
-            vendorItems: components["schemas"]["InventoryItem"][];
-        };
-        UnitOfMeasureCategory: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description Name of the category
-             * @example Volume
-             */
-            categoryName: string;
-            /**
-             * @description List of units of measure under the category
-             * @example [
-             *       {
-             *         "id": 1,
-             *         "name": "pound",
-             *         "abbreviation": "lbs",
-             *         "category": {}
-             *       }
-             *     ]
-             */
-            unitsOfMeasure: components["schemas"]["UnitOfMeasure"][];
-            /**
-             * @description The designated unit all other units under this category use for conversions.
-             * @example {
-             *       "id": 1,
-             *       "name": "pound",
-             *       "abbreviation": "lbs",
-             *       "category": {}
-             *     }
-             */
-            baseConversionUnit?: components["schemas"]["UnitOfMeasure"] | null;
-        };
-        UnitOfMeasure: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /** @example  */
-            name: string;
-            /** @example  */
-            abbreviation: string;
-            /** @example {
-             *       "id": 1,
-             *       "categoryName": "Weight",
-             *       "unitsOfMeasure": [
-             *         {}
-             *       ]
-             *     } */
-            category?: components["schemas"]["UnitOfMeasureCategory"];
-            /** @example  */
-            conversionFactorToBase?: string;
-        };
-        InventoryItemPackage: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description Name description of a package type
-             * @example Box
-             */
-            packageName: string;
-        };
-        InventoryItemSize: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description The measure quantity of the measureUnit property
-             * @example 8
-             */
-            measureAmount: number;
-            /**
-             * @description The unit of measure scaling the measureAmount property
-             * @example {
-             *       "id": 1,
-             *       "name": "pound",
-             *       "abbreviation": "lbs",
-             *       "category": {
-             *         "id": 1,
-             *         "categoryName": "Weight",
-             *         "unitsOfMeasure": [
-             *           {}
-             *         ]
-             *       }
-             *     }
-             */
-            measureUnit: components["schemas"]["UnitOfMeasure"];
-            /**
-             * @description The type of package for this item's size.
-             * @example {
-             *       "id": 1,
-             *       "packageName": "box"
-             *     }
-             */
-            packageType: components["schemas"]["InventoryItemPackage"];
-            /**
-             * @description The inventoryitem associated with this InventoryItemSize
-             * @example {
-             *       "id": 1,
-             *       "itemName": "flour",
-             *       "category": {},
-             *       "vendor": {},
-             *       "itemSizes": [
-             *         {}
-             *       ]
-             *     }
-             */
-            inventoryItem: components["schemas"]["InventoryItem"];
-            /**
-             * @description The cost for this inventory item / size combination
-             * @example 8.49
-             */
-            cost: string;
-        };
-        InventoryItem: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /** @example  */
-            itemName: string;
-            /**
-             * @description The assigned category
-             * @example {
-             *       "id": 1,
-             *       "categoryName": "dry goods",
-             *       "categoryItems": [
-             *         {}
-             *       ]
-             *     }
-             */
-            category?: components["schemas"]["InventoryItemCategory"] | null;
-            /**
-             * @description The assigned Vendor
-             * @example {
-             *       "id": 1,
-             *       "vendorName": "shaws",
-             *       "vendorItems": [
-             *         {}
-             *       ]
-             *     }
-             */
-            vendor?: components["schemas"]["InventoryItemVendor"] | null;
-            /**
-             * @description The size options to the item
-             * @example [
-             *       {
-             *         "id": 1,
-             *         "measureAmount": 2,
-             *         "measureUnit": {
-             *           "id": 1,
-             *           "name": "pound",
-             *           "abbreviation": "lbs",
-             *           "category": {}
-             *         },
-             *         "packageType": {
-             *           "id": 1,
-             *           "packageName": "box"
-             *         },
-             *         "inventoryItem": {},
-             *         "cost": "18.99"
-             *       }
-             *     ]
-             */
-            itemSizes: components["schemas"]["InventoryItemSize"][];
-        };
-        InventoryAreaItem: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * @description The inventory count this item was recorded
-             * @example {
-             *       "id": 1,
-             *       "countDate": "2025-08-10T22:43:36.097Z",
-             *       "inventoryArea": {},
-             *       "countedItems": [
-             *         {}
-             *       ]
-             *     }
-             */
-            parentInventoryCount: components["schemas"]["InventoryAreaCount"];
-            /**
-             * @description The inventory item that was recorded
-             * @example {
-             *       "id": 1,
-             *       "itemName": "flour",
-             *       "category": {},
-             *       "vendor": {},
-             *       "itemSizes": [
-             *         {}
-             *       ]
-             *     }
-             */
-            countedItem: components["schemas"]["InventoryItem"];
-            /**
-             * @description The unit amount of the recorded inventory item / size combination
-             * @example 1
-             */
-            amount: number;
-            /**
-             * @description The size of the inventory item recorded
-             * @example {
-             *       "id": 1,
-             *       "measureAmount": 2,
-             *       "measureUnit": {
-             *         "id": 1,
-             *         "name": "pound",
-             *         "abbreviation": "lbs",
-             *         "category": {}
-             *       },
-             *       "packageType": {
-             *         "id": 1,
-             *         "packageName": "box"
-             *       },
-             *       "inventoryItem": {},
-             *       "cost": "18.99"
-             *     }
-             */
-            countedItemSize: components["schemas"]["InventoryItemSize"];
-        };
-        InventoryAreaCount: {
-            /**
-             * @description The unique identifier of the entity
-             * @example 1
-             */
-            id: number;
-            /**
-             * Format: date-time
-             * @description The date the count was taken
-             * @example 2025-06-05T23:00:17.814Z
-             */
-            countDate: string;
-            /**
-             * @description The area where the count was taken
-             * @example {
-             *       "id": 1,
-             *       "areaName": "dry storage",
-             *       "inventoryCounts": [
-             *         {}
-             *       ]
-             *     }
-             */
-            inventoryArea: components["schemas"]["InventoryArea"];
-            /**
-             * @description Inventory items that were recorded during the count.
-             * @example [
-             *       {
-             *         "id": 1,
-             *         "parentInventoryCount": {},
-             *         "countedItem": {
-             *           "id": 1,
-             *           "itemName": "flour",
-             *           "category": {},
-             *           "vendor": {},
-             *           "itemSizes": [
-             *             {}
-             *           ]
-             *         },
-             *         "amount": 1,
-             *         "countedItemSize": {
-             *           "id": 1,
-             *           "measureAmount": 2,
-             *           "measureUnit": {
-             *             "id": 1,
-             *             "name": "pound",
-             *             "abbreviation": "lbs",
-             *             "category": {}
-             *           },
-             *           "packageType": {
-             *             "id": 1,
-             *             "packageName": "box"
-             *           },
-             *           "inventoryItem": {},
-             *           "cost": "18.99"
-             *         }
-             *       }
-             *     ]
-             */
-            countedItems: components["schemas"]["InventoryAreaItem"][];
-        };
-        CreateInventoryAreaDto: {
-            /**
-             * @description Name of the InventoryArea.
-             * @example Dry Storage
-             */
-            areaName: string;
-        };
-        UpdateInventoryAreaDto: {
-            /**
-             * @description Name of the InventoryArea.
-             * @example Dry Storage
-             */
-            areaName?: string;
-        };
-        CreateInventoryItemSizeDto: {
-            /**
-             * @description Id of InventoryItem entity. Is required if sending DTO to inventory-item-size endpoint. Is not required if sending DTO as a nested dto of a create inventory-item request.
-             * @example 1
-             */
-            inventoryItemId?: number | null;
-            /**
-             * @description Id of UnitofMeasure entity.
-             * @example 2
-             */
-            measureUnitId: number;
-            /**
-             * @description the unit quantity of the UnitofMeasure entity.
-             * @example 10
-             */
-            measureAmount: number;
-            /**
-             * @description Id of InventoryItemPackage entity.
-             * @example 3
-             */
-            inventoryPackageId: number;
-            /**
-             * @description Price paid for the InventoryItem entity.
-             * @example 4.99
-             */
-            cost: number;
-        };
-        CreateInventoryAreaItemDto: {
-            /**
-             * @description Id for InventoryAreaCount entity. Is required if sending DTO to inventory-area-item endpoint. Is not required if sending DTO as a nested dto of a create inventory-area-count request.
-             * @example 1
-             */
-            parentInventoryCountId?: number | null;
-            /**
-             * @description Id for InventoryItem entity.
-             * @example 2
-             */
-            countedInventoryItemId: number;
-            /**
-             * @description The amount of InventoryItem per unit.
-             * @example 6
-             */
-            countedAmount: number;
-            /**
-             * @description Id for InventoryItemSize entity. If countedItemSizeId is null, countedItemSizeDto must be populated.
-             * @example 3
-             */
-            countedItemSizeId: number | null;
-            /**
-             * @description Is optional, if countedItemSizeDto is null, countedItemSizeId must be populated.
-             * @example {
-             *       "measureUnitId": 1,
-             *       "measureAmount": 2,
-             *       "inventoryPackageId": 3,
-             *       "cost": 4.99
-             *     }
-             */
-            countedItemSizeDto: components["schemas"]["CreateInventoryItemSizeDto"] | null;
-        };
-        CreateInventoryAreaCountDto: {
-            /**
-             * @description Id for InventoryArea entity.
-             * @example 1
-             */
-            inventoryAreaId: number;
-            /**
-             * @description Counted InventoryItems for the InventoryAreaCount.
-             * @example [
-             *       {
-             *         "mode": "create",
-             *         "countedInventoryItemId": 1,
-             *         "countedAmount": 2,
-             *         "countedItemSizeId": 3,
-             *         "countedItemSizeDto": {
-             *           "mode": "create",
-             *           "measureUnitId": 4,
-             *           "measureAmount": 5,
-             *           "inventoryPackageId": 6,
-             *           "cost": 7.99
-             *         }
-             *       }
-             *     ]
-             */
-            itemCountDtos: components["schemas"]["CreateInventoryAreaItemDto"][];
-        };
-        UpdateInventoryItemSizeDto: {
-            /**
-             * @description Id of UnitofMeasure entity.
-             * @example 1
-             */
-            measureUnitId?: number;
-            /**
-             * @description the unit quantity of the UnitofMeasure entity.
-             * @example 10
-             */
-            measureAmount?: number;
-            /**
-             * @description Id of InventoryItemPackage entity.
-             * @example 2
-             */
-            inventoryPackageId?: number;
-            /**
-             * @description Prsice paid for the InventoryItem entity.
-             * @example 3.99
-             */
-            cost?: number;
-        };
-        NestedInventoryItemSizeDto: {
-            /**
-             * @description Determines if this dto is to update or create a resource
-             * @example update
-             * @enum {string}
-             */
-            mode: "create" | "update";
-            /**
-             * @description Id for InventoryItemSize entity when updating
-             * @example 1
-             */
-            id?: number;
-            /**
-             * @description CreateInventoryItemSizeDto for InventoryItemSize entity.
-             * @example {
-             *       "measureUnitId": 1,
-             *       "measureAmount": 10,
-             *       "inventoryPackageId": 1,
-             *       "cost": 100
-             *     }
-             */
-            createDto?: components["schemas"]["CreateInventoryItemSizeDto"];
-            /**
-             * @description UpdateInventoryItemSizeDto for InventoryItemSize entity.
-             * @example {
-             *       "measureUnitId": 1,
-             *       "measureAmount": 10,
-             *       "inventoryPackageId": 1,
-             *       "cost": 100
-             *     }
-             */
-            updateDto?: components["schemas"]["UpdateInventoryItemSizeDto"];
-        };
-        UpdateInventoryAreaItemDto: {
-            /**
-             * @description Id for InventoryItem entity.
-             * @example 1
-             */
-            countedInventoryItemId?: number;
-            /**
-             * @description The amount of InventoryItem per unit.
-             * @example 6
-             */
-            countedAmount?: number;
-            /**
-             * @description Id for InventoryItemSize entity. If countedItemSizeId is populated, countedItemSizeDto must be null/undefined.
-             * @example 2
-             */
-            countedItemSizeId?: number | null;
-            /**
-             * @description If countedItemSizeDto is populated, countedItemSizeId must be null/undefined.
-             * @example {
-             *       "mode": "update",
-             *       "id": 5,
-             *       "updateDto": {
-             *         "measureUnitId": 1,
-             *         "measureAmount": 2,
-             *         "inventoryPackageId": 3,
-             *         "cost": 4
-             *       }
-             *     }
-             */
-            countedItemSizeDto?: components["schemas"]["NestedInventoryItemSizeDto"] | null;
-        };
-        NestedInventoryAreaItemDto: {
-            /**
-             * @description Determines if this dto is to update or create a resource
-             * @example create
-             * @enum {string}
-             */
-            mode: "create" | "update";
-            /**
-             * @description Id for InventoryAreaItem entity when updating
-             * @example 1
-             */
-            id?: number;
-            /**
-             * @description CreateInventoryAreaItemDto for InventoryAreaItem entity.
-             * @example {
-             *       "parentInventoryCountId": 1,
-             *       "countedInventoryItemId": 2,
-             *       "countedAmount": 3,
-             *       "countedItemSizeId": 4,
-             *       "countedItemSizeDto": {
-             *         "inventoryItemId": 1,
-             *         "measureUnitId": 2,
-             *         "measureAmount": 3,
-             *         "inventoryPackageId": 4,
-             *         "cost": 5
-             *       }
-             *     }
-             */
-            createDto?: components["schemas"]["CreateInventoryAreaItemDto"];
-            /**
-             * @description UpdateInventoryAreaItemDto for InventoryAreaItem entity.
-             * @example {
-             *       "countedInventoryItemId": 1,
-             *       "countedAmount": 2,
-             *       "countedItemSizeId": 3,
-             *       "countedItemSizeDto": {
-             *         "mode": "create",
-             *         "createDto": {
-             *           "inventoryItemId": 1,
-             *           "measureUnitId": 2,
-             *           "measureAmount": 3,
-             *           "inventoryPackageId": 4,
-             *           "cost": 5.99
-             *         }
-             *       }
-             *     }
-             */
-            updateDto?: components["schemas"]["UpdateInventoryAreaItemDto"];
-        };
-        UpdateInventoryAreaCountDto: {
-            /**
-             * @description Id for Inventory-Area entity.
-             * @example 1
-             */
-            inventoryAreaId?: number;
-            /**
-             * @description Counted InventoryItems for the InventoryAreaCount.
-             * @example [
-             *       {
-             *         "id": 1,
-             *         "dto": {
-             *           "measureUnitId": 4,
-             *           "measureAmount": 5,
-             *           "inventoryPackageId": 6,
-             *           "cost": 7.99
-             *         }
-             *       }
-             *     ]
-             */
-            itemCountDtos?: components["schemas"]["NestedInventoryAreaItemDto"][];
-        };
-        CreateInventoryItemDto: {
-            /**
-             * @description Name of InventoryItem entity.
-             * @example Evaporated Milk
-             */
-            itemName: string;
-            /**
-             * @description Id of InventoryItemCategory entity.
-             * @example 1
-             */
-            inventoryItemCategoryId?: number | null;
-            /**
-             * @description Id of InventoryItemVendor entity.
-             * @example 2
-             */
-            vendorId?: number | null;
-            /**
-             * @description Child dtos are used when creating/updating an entity through a parent (InventoryItem).
-             * @example [
-             *       {
-             *         "measureUnitId": 1,
-             *         "measureAmount": 2,
-             *         "inventoryPackageId": 3,
-             *         "cost": 4.99
-             *       }
-             *     ]
-             */
-            itemSizeDtos?: components["schemas"]["CreateInventoryItemSizeDto"][] | null;
-        };
-        UpdateInventoryItemDto: {
-            /**
-             * @description Name of InventoryItem entity.
-             * @example Sliced Almonds
-             */
-            itemName?: string;
-            /**
-             * @description Id of InventoryItemCategory entity.
-             * @example 1
-             */
-            inventoryItemCategoryId?: number | null;
-            /**
-             * @description Id of InventoryItemVendor entity.
-             * @example 2
-             */
-            vendorId?: number | null;
-            /**
-             * @description Mixed array of CreateInventoryItemSizeDtos and NestedUpdateInventoryItemSizeDtos.
-             * @example [
-             *       {
-             *         "mode": "update",
-             *         "id": 1,
-             *         "updateDto": {
-             *           "measureUnitId": 1,
-             *           "measureAmount": 2,
-             *           "inventoryPackageId": 3,
-             *           "cost": 4
-             *         }
-             *       },
-             *       {
-             *         "mode": "create",
-             *         "createDto": {
-             *           "inventoryItemId": 1,
-             *           "measureUnitId": 2,
-             *           "measureAmount": 3,
-             *           "inventoryPackageId": 4,
-             *           "cost": 5
-             *         }
-             *       }
-             *     ]
-             */
-            itemSizeDtos?: components["schemas"]["NestedInventoryItemSizeDto"][] | null;
-        };
-        CreateInventoryItemCategoryDto: {
-            /**
-             * @description Name of InventoryItemCategory entity.
-             * @example Dairy
-             */
-            itemCategoryName: string;
-        };
-        UpdateInventoryItemCategoryDto: {
-            /**
-             * @description Name of InventoryItemCategory entity.
-             * @example Dry Goods
-             */
-            itemCategoryName?: string;
-        };
-        CreateInventoryItemPackageDto: {
-            /**
-             * @description Name for InventoryItemPackage entity.
-             * @example Box
-             */
-            packageName: string;
-        };
-        UpdateInventoryItemPackageDto: {
-            /**
-             * @description Name for InventoryItemPackage entity.
-             * @example Can
-             */
-            packageName?: string;
-        };
-        CreateInventoryItemVendorDto: {
-            /**
-             * @description Name of InventoryItemVendor entity.
-             * @example Cysco
-             */
-            vendorName: string;
-        };
-        UpdateInventoryItemVendorDto: {
-            /**
-             * @description Name of InventoryItemVendor entity.
-             * @example Driscols
-             */
-            vendorName?: string;
-        };
-        CreateUnitOfMeasureDto: {
-            /**
-             * @description Name of the UnitofMeasure entity.
-             * @example Pound
-             */
-            unitName: string;
-            /**
-             * @description abbrieviation of the UnitofMeasure entity's name.
-             * @example lb
-             */
-            abbreviation: string;
-            /**
-             * @description Id of the UnitofMeasureCategory entity that the UnitofMeasure falls under.
-             * @example 1
-             */
-            categoryId?: number;
-            /**
-             * @description The conversion factor stored as a string to prevent rounding errors, to the base amount.
-             * @example 3785.4080001023799014
-             */
-            conversionFactorToBase?: string;
-        };
-        UpdateUnitOfMeasureDto: {
-            /**
-             * @description Name of the UnitofMeasure entity.
-             * @example Kilogram
-             */
-            unitName?: string;
-            /**
-             * @description abbrieviation of the UnitofMeasure entity's name.
-             * @example kg
-             */
-            abbreviation?: string;
-            /**
-             * @description Id of the UnitofMeasureCategory entity that the UnitofMeasure falls under.
-             * @example 1
-             */
-            categoryId?: number;
-            /**
-             * @description The conversion factor stored as a string to prevent rounding errors, to the base amount.
-             * @example 3785.4080001023799014
-             */
-            conversionFactorToBase?: string;
-        };
-        CreateUnitOfMeasureCategoryDto: {
-            /**
-             * @description Name of UnitCategory entity.
-             * @example Weight
-             */
-            categoryName: string;
-            /**
-             * @description The UnitOfMeasure entity that all UnitofMeasure entities under the category convert to as part of conversions.
-             * @example 1
-             */
-            baseUnitId?: number | null;
-        };
-        UpdateUnitOfMeasureCategoryDto: {
-            /**
-             * @description Name of UnitCategory entity.
-             * @example Volume
-             */
-            categoryName?: string;
-            /**
-             * @description The UnitOfMeasure entity that all UnitofMeasure entities under the category convert to as part of conversions.
-             * @example 1
-             */
-            baseUnitId?: number | null;
         };
         RecipeSubCategory: {
             /**
@@ -4418,6 +4220,61 @@ export interface components {
              */
             quantityMeasurementId: number;
         };
+        UpdateRecipeIngredientDto: {
+            /**
+             * @description The unit amount of the UnitofMeasure of the InventoryItem
+             * @example 1
+             */
+            quantity?: number;
+            /**
+             * @description Id of the UnitofMeasure entity.
+             * @example 2
+             */
+            quantityMeasurementId?: number;
+            /**
+             * @description Id of InventoryItem used as the ingredient, is optional. If inventoryItemId is null, subRecipeIngredientId must be populated, both cannot be populated.
+             * @example 3
+             */
+            ingredientInventoryItemId?: number | null;
+            /**
+             * @description Id of Recipe entity being used as a recipe ingredient, is optional. If subRecipeIngredientId is null, inventoryItemId must be populated, both cannot be populated.
+             * @example 4
+             */
+            ingredientRecipeId?: number | null;
+        };
+        NestedRecipeIngredientDto: {
+            /**
+             * @description Determines if this dto is to update or create a resource
+             * @example create
+             * @enum {string}
+             */
+            mode: "create" | "update";
+            /**
+             * @description Id for RecipeIngredient entity when updating
+             * @example 1
+             */
+            id?: number;
+            /**
+             * @description Create dto of a RecipeIngredient entity.
+             * @example {
+             *       "ingredientInventoryItemId": 1,
+             *       "ingredientRecipeId": null,
+             *       "quantity": 2,
+             *       "quantityMeasurementId": 3
+             *     }
+             */
+            createDto?: components["schemas"]["CreateRecipeIngredientDto"];
+            /**
+             * @description Update dto of a RecipeIngredient entity.
+             * @example {
+             *       "quantity": 1,
+             *       "quantityMeasurementId": 2,
+             *       "ingredientInventoryItemId": null,
+             *       "ingredientRecipeId": 4
+             *     }
+             */
+            updateDto?: components["schemas"]["UpdateRecipeIngredientDto"];
+        };
         CreateRecipeDto: {
             /**
              * @description Name of the Recipe entity.
@@ -4477,75 +4334,26 @@ export interface components {
              * @description Array of CreateRecipeIngredientDto.
              * @example [
              *       {
-             *         "ingredientInventoryItemId": 1,
-             *         "ingredientRecipeId": null,
-             *         "quantity": 2,
-             *         "quantityMeasurementId": 3
+             *         "mode": "create",
+             *         "createDto": {
+             *           "ingredientInventoryItemId": 1,
+             *           "ingredientRecipeId": null,
+             *           "quantity": 2,
+             *           "quantityMeasurementId": 3
+             *         }
              *       },
              *       {
-             *         "ingredientInventoryItemId": null,
-             *         "ingredientRecipeId": 4,
-             *         "quantity": 5,
-             *         "quantityMeasurementId": 6
+             *         "mode": "create",
+             *         "createDto": {
+             *           "ingredientInventoryItemId": null,
+             *           "ingredientRecipeId": 4,
+             *           "quantity": 5,
+             *           "quantityMeasurementId": 6
+             *         }
              *       }
              *     ]
              */
-            ingredientDtos?: components["schemas"]["CreateRecipeIngredientDto"][];
-        };
-        UpdateRecipeIngredientDto: {
-            /**
-             * @description The unit amount of the UnitofMeasure of the InventoryItem
-             * @example 1
-             */
-            quantity?: number;
-            /**
-             * @description Id of the UnitofMeasure entity.
-             * @example 2
-             */
-            quantityMeasurementId?: number;
-            /**
-             * @description Id of InventoryItem used as the ingredient, is optional. If inventoryItemId is null, subRecipeIngredientId must be populated, both cannot be populated.
-             * @example 3
-             */
-            ingredientInventoryItemId?: number | null;
-            /**
-             * @description Id of Recipe entity being used as a recipe ingredient, is optional. If subRecipeIngredientId is null, inventoryItemId must be populated, both cannot be populated.
-             * @example 4
-             */
-            ingredientRecipeId?: number | null;
-        };
-        NestedRecipeIngredientDto: {
-            /**
-             * @description Determines if this dto is to update or create a resource
-             * @example create
-             * @enum {string}
-             */
-            mode: "create" | "update";
-            /**
-             * @description Id for RecipeIngredient entity when updating
-             * @example 1
-             */
-            id?: number;
-            /**
-             * @description Create dto of a RecipeIngredient entity.
-             * @example {
-             *       "ingredientInventoryItemId": 1,
-             *       "ingredientRecipeId": null,
-             *       "quantity": 2,
-             *       "quantityMeasurementId": 3
-             *     }
-             */
-            createDto?: components["schemas"]["CreateRecipeIngredientDto"];
-            /**
-             * @description Update dto of a RecipeIngredient entity.
-             * @example {
-             *       "quantity": 1,
-             *       "quantityMeasurementId": 2,
-             *       "ingredientInventoryItemId": null,
-             *       "ingredientRecipeId": 4
-             *     }
-             */
-            updateDto?: components["schemas"]["UpdateRecipeIngredientDto"];
+            ingredientDtos?: components["schemas"]["NestedRecipeIngredientDto"][];
         };
         UpdateRecipeDto: {
             /**
@@ -4636,27 +4444,6 @@ export interface components {
              */
             parentCategoryId: number;
         };
-        CreateRecipeCategoryDto: {
-            /**
-             * @description Name of the RecipeCategory entity.
-             * @example Pies
-             */
-            categoryName: string;
-            /**
-             * @description Array of CreateChildRecipeSubCategoryDtos, child dtos are used when creating the parent RecipeCategory with child RecipeSubCategory entities.
-             * @example [
-             *       {
-             *         "mode": "create",
-             *         "subCategoryName": "savory pies"
-             *       },
-             *       {
-             *         "mode": "create",
-             *         "subCategoryName": "sweet pies"
-             *       }
-             *     ]
-             */
-            subCategoryDtos?: components["schemas"]["CreateRecipeSubCategoryDto"][];
-        };
         UpdateRecipeSubCategoryDto: {
             /**
              * @description Name of the RecipeSubCategory entity.
@@ -4691,6 +4478,31 @@ export interface components {
              */
             updateDto?: components["schemas"]["UpdateRecipeSubCategoryDto"];
         };
+        CreateRecipeCategoryDto: {
+            /**
+             * @description Name of the RecipeCategory entity.
+             * @example Pies
+             */
+            categoryName: string;
+            /**
+             * @description Array of CreateChildRecipeSubCategoryDtos, child dtos are used when creating the parent RecipeCategory with child RecipeSubCategory entities.
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "subCategoryName": "savory pies"
+             *         }
+             *       },
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "subCategoryName": "sweet pies"
+             *         }
+             *       }
+             *     ]
+             */
+            subCategoryDtos?: components["schemas"]["NestedRecipeSubCategoryDto"][];
+        };
         UpdateRecipeCategoryDto: {
             /**
              * @description Name of the RecipeCategory entity.
@@ -4716,6 +4528,243 @@ export interface components {
              *     ]
              */
             subCategoryDtos?: components["schemas"]["NestedRecipeSubCategoryDto"][];
+        };
+        Template: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description Name of the template
+             * @example Spring Pies
+             */
+            templateName: string;
+            /**
+             * @description Differentiates whether the template is for pie products or not.
+             * @example true
+             */
+            isPie: boolean;
+            /**
+             * @description A list of template items representing the rows of the printed template
+             * @example [
+             *       {
+             *         "id": 1,
+             *         "displayName": "CLAPPLE",
+             *         "menuItem": {
+             *           "id": 1,
+             *           "itemname": "Classic Apple",
+             *           "category": {},
+             *           "validSizes": [
+             *             {
+             *               "id": 1,
+             *               "name": "medium"
+             *             }
+             *           ],
+             *           "definedContainerItems": [
+             *             {}
+             *           ],
+             *           "containerOptions": {}
+             *         },
+             *         "tablePosIndex": 0,
+             *         "parentTemplate": {}
+             *       }
+             *     ]
+             */
+            templateItems: components["schemas"]["TemplateMenuItem"][];
+        };
+        TemplateMenuItem: {
+            /**
+             * @description The unique identifier of the entity
+             * @example 1
+             */
+            id: number;
+            /**
+             * @description Name to be printed on document representing the MenuItem
+             * @example CLAPPLE
+             */
+            displayName: string;
+            /**
+             * @description The item being represented in the template item (as a row on the template)
+             * @example {
+             *       "id": 1,
+             *       "itemname": "Classic Apple",
+             *       "category": {},
+             *       "validSizes": [
+             *         {
+             *           "id": 1,
+             *           "name": "medium"
+             *         }
+             *       ],
+             *       "definedContainerItems": [
+             *         {}
+             *       ],
+             *       "containerOptions": {}
+             *     }
+             */
+            menuItem: components["schemas"]["MenuItem"];
+            /**
+             * @description The index specifying the row order of this template item on the template (0 being the first row at the top ignoring the header row)
+             * @example 0
+             */
+            tablePosIndex: number;
+            /**
+             * @description The template this template item is for
+             * @example {
+             *       "id": 1,
+             *       "templateName": "Summer Pies",
+             *       "isPie": true,
+             *       "templateItems": [
+             *         {}
+             *       ]
+             *     }
+             */
+            parentTemplate: components["schemas"]["Template"];
+        };
+        CreateTemplateMenuItemDto: {
+            /**
+             * @description Name to be used on the baking list representing the referenced MenuItem.
+             * @example CBP
+             */
+            displayName: string;
+            /**
+             * @description Id of the MenuItem entity being displayed on the Template.
+             * @example 1
+             */
+            menuItemId: number;
+            /**
+             * @description The row position of the TemplateMenuItem on the parent Template.
+             * @example 0
+             */
+            tablePosIndex: number;
+            /**
+             * @description Id of the parent Template entity. Is required if sending DTO to template-menu-item endpoint. Is not required if sending DTO as a nested dto of a create template request.
+             * @example 2
+             */
+            templateId?: number | null;
+        };
+        UpdateTemplateMenuItemDto: {
+            /**
+             * @description Name to be used on the baking list representing the referenced MenuItem.
+             * @example POTM
+             */
+            displayName?: string;
+            /**
+             * @description Id of the MenuItem entity being displayed on the Template.
+             * @example 1
+             */
+            menuItemId?: number;
+            /**
+             * @description The row position of the TemplateMenuItem on the parent Template.
+             * @example 2
+             */
+            tablePosIndex?: number;
+            /**
+             * @description Id of the parent Template entity.
+             * @example 3
+             */
+            templateId?: number;
+        };
+        NestedTemplateMenuItemDto: {
+            /**
+             * @description Determines if this dto is to update or create a resource
+             * @example create
+             * @enum {string}
+             */
+            mode: "create" | "update";
+            /**
+             * @description Id for TemplateMenuItem entity when updating
+             * @example 1
+             */
+            id?: number;
+            /**
+             * @description Create dto of a TemplateMenuItem entity.
+             * @example {
+             *       "displayName": "CLAPPLE",
+             *       "menuItemId": 1,
+             *       "tablePosIndex": 0,
+             *       "templateId": 1
+             *     }
+             */
+            createDto?: components["schemas"]["CreateTemplateMenuItemDto"];
+            /**
+             * @description Update dto of a TemplateMenuItem entity.
+             * @example {
+             *       "displayName": "CLAPPLE",
+             *       "menuItemId": 1,
+             *       "tablePosIndex": 0
+             *     }
+             */
+            updateDto?: components["schemas"]["UpdateTemplateMenuItemDto"];
+        };
+        CreateTemplateDto: {
+            /**
+             * @description Name of the Template entity.
+             * @example Summer Pies
+             */
+            templateName: string;
+            /**
+             * @description If the template displays a list of pies. Templates display either Pies or Pastries.
+             * @example false
+             */
+            isPie?: boolean;
+            /**
+             * @description Array of CreateChildTemplateMenuItemDtos, child dtos are used when creating a Template entity with child TemplateMenuItem entites.
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "displayName": "CLAPPLE",
+             *           "menuItemId": 1,
+             *           "tablePosIndex": 0
+             *         }
+             *       },
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "displayName": "MIX",
+             *           "menuItemId": 2,
+             *           "tablePosIndex": 1
+             *         }
+             *       }
+             *     ]
+             */
+            templateItemDtos?: components["schemas"]["NestedTemplateMenuItemDto"][];
+        };
+        UpdateTemplateDto: {
+            /**
+             * @description Name of the Template entity.
+             * @example Spring Pastries
+             */
+            templateName?: string;
+            /**
+             * @description If the template displays a list of pies. Templates display either Pies or Pastries.
+             * @example false
+             */
+            isPie?: boolean;
+            /**
+             * @description Mixed array of CreateChildTemplateMenuItemDtos and UpdateChildTemplateMenuItemDto, child dtos are used when updating a Template entity with created/updated child TemplateMenuItem entites.
+             * @example [
+             *       {
+             *         "mode": "create",
+             *         "createDto": {
+             *           "displayName": "CLAPPLE",
+             *           "menuItemId": 1,
+             *           "tablePosIndex": 0
+             *         }
+             *       },
+             *       {
+             *         "mode": "update",
+             *         "id": 3,
+             *         "updateDto": {
+             *           "displayName": "MIX",
+             *           "menuItemId": 2,
+             *           "tablePosIndex": 1
+             *         }
+             *       }
+             *     ]
+             */
+            templateItemDtos?: components["schemas"]["NestedTemplateMenuItemDto"][];
         };
     };
     responses: never;
@@ -5086,2288 +5135,6 @@ export interface operations {
                 content?: never;
             };
             /** @description Role to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *               - orderCategory name
-                 *
-                 *               - recipient
-                 *
-                 *               - fulfillmentDate
-                 *
-                 *               - createdAt */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                /** @description search by recipient name or orderItems menuItem name */
-                search?: string;
-                /** @description Filterable fields. Use format: field=value. Available filters:
-                 *
-                 *               - **orderCategory** (e.g., `orderCategory=5`)
-                 *
-                 *               - **isFrozen** (e.g., `isFrozen=true`)
-                 *
-                 *               - **fulfillmentType** (e.g., `fulfillmentType=pickup`) */
-                filters?: string[];
-                dateBy?: string;
-                /** @description Start date (inclusive) in ISO format (e.g., 2025-05-01) */
-                startDate?: string;
-                /** @description End date (inclusive) in ISO format (e.g., 2025-05-31) */
-                endDate?: string;
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["Order"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    OrderController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateOrderDto"];
-            };
-        };
-        responses: {
-            /** @description Order successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Order"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Order"];
-                };
-            };
-            /** @description Order not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateOrderDto"];
-            };
-        };
-        responses: {
-            /** @description Order successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Order"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderCategoryController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                 - categoryName */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["OrderCategory"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    OrderCategoryController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateOrderCategoryDto"];
-            };
-        };
-        responses: {
-            /** @description Order Type successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderCategory"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderCategoryController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order Type found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderCategory"];
-                };
-            };
-            /** @description Order Type not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderCategoryController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order Type successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order Type not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderCategoryController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateOrderCategoryDto"];
-            };
-        };
-        responses: {
-            /** @description Order Type successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderCategory"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order Type to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderMenuItemController_findAll: {
-        parameters: {
-            query: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                 - menuItem name '
-                 *
-                 *                 - quantity */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                search: string;
-                /** @description Filterable fields. Use format: field=value. Available filters:
-                 *
-                 *               - **order** (e.g., `order=5`) */
-                filters?: string[];
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["OrderMenuItem"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    OrderMenuItemController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateOrderMenuItemDto"];
-            };
-        };
-        responses: {
-            /** @description Order Menu Item successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderMenuItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderMenuItemController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order Menu Item found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderMenuItem"];
-                };
-            };
-            /** @description Order Menu Item not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderMenuItemController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order Menu Item successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order Menu Item not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderMenuItemController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateOrderMenuItemDto"];
-            };
-        };
-        responses: {
-            /** @description Order Menu Item successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderMenuItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order Menu Item to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderContainerItemController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                     - containedItem name */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["OrderContainerItem"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    OrderContainerItemController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateOrderContainerItemDto"];
-            };
-        };
-        responses: {
-            /** @description Order Menu Item Component successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderContainerItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderContainerItemController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order Menu Item Component found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderContainerItem"];
-                };
-            };
-            /** @description Order Menu Item Component not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderContainerItemController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Order Menu Item Component successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order Menu Item Component not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    OrderContainerItemController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateOrderContainerItemDto"];
-            };
-        };
-        responses: {
-            /** @description Order Menu Item Component successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderContainerItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Order Menu Item Component to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemCategoryController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                 - categoryName */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["MenuItemCategory"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    MenuItemCategoryController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateMenuItemCategoryDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Category successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemCategory"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemCategoryController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Category found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemCategory"];
-                };
-            };
-            /** @description Menu Item Category not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemCategoryController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Category successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Category not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemCategoryController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMenuItemCategoryDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Category successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemCategory"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Category to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemSizeController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                 - name */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["MenuItemSize"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    MenuItemSizeController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateMenuItemSizeDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Size successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemSize"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemSizeController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Size found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemSize"];
-                };
-            };
-            /** @description Menu Item Size not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemSizeController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Size successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Size not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemSizeController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMenuItemSizeDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Size successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemSize"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Size to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *               - itemName'
-                 *
-                 *               - category (by name) */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                /** @description search by MenuItem name */
-                search?: string;
-                /** @description Filterable fields. Use format: field=value. Available filters:
-                 *
-                 *               - **category** (e.g., `category=5`) */
-                filters?: string[];
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["MenuItem"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    MenuItemController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateMenuItemDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItem"];
-                };
-            };
-            /** @description Menu Item not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMenuItemDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerItemController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                 - containedItem name */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["MenuItemContainerItem"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    MenuItemContainerItemController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateMenuItemContainerItemDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Component successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerItemController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Component found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerItem"];
-                };
-            };
-            /** @description Menu Item Component not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerItemController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Component successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Component not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerItemController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMenuItemContainerItemDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Component successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Component to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerOptionsController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["MenuItemContainerOptions"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    MenuItemContainerOptionsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateMenuItemContainerOptionsDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Component Options created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerOptions"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerOptionsController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Component Options found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerOptions"];
-                };
-            };
-            /** @description Menu Item Component Options not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerOptionsController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Menu Item Component Options successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Component Options not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerOptionsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMenuItemContainerOptionsDto"];
-            };
-        };
-        responses: {
-            /** @description Menu Item Component Options successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerOptions"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Component Options to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerRuleController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                     -validItem name */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["MenuItemContainerRule"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    MenuItemContainerRuleController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateMenuItemContainerRuleDto"];
-            };
-        };
-        responses: {
-            /** @description Component Option successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerRule"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerRuleController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Component Option found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerRule"];
-                };
-            };
-            /** @description Component Option not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerRuleController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Component Option successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Component Option not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuItemContainerRuleController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMenuItemContainerRuleDto"];
-            };
-        };
-        responses: {
-            /** @description Component Option successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuItemContainerRule"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Menu Item Size to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                 - templateName */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["Template"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    TemplateController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateTemplateDto"];
-            };
-        };
-        responses: {
-            /** @description Template successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Template"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Template found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Template"];
-                };
-            };
-            /** @description Template not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Template successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Template not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateTemplateDto"];
-            };
-        };
-        responses: {
-            /** @description Template successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Template"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Template to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateMenuItemController_findAll: {
-        parameters: {
-            query: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *                 - tablePosIndex */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                search: string;
-                /** @description Filterable fields. Use format: field=value. Available filters:
-                 *
-                 *               - **parentTemplate** (e.g., `parentTemplate=5`) */
-                filters?: string[];
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["TemplateMenuItem"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    TemplateMenuItemController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateTemplateMenuItemDto"];
-            };
-        };
-        responses: {
-            /** @description Template Menu Item successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TemplateMenuItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateMenuItemController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Template Menu Item found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TemplateMenuItem"];
-                };
-            };
-            /** @description Template Menu Item not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateMenuItemController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Template Menu Item successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Template Menu Item not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TemplateMenuItemController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateTemplateMenuItemDto"];
-            };
-        };
-        responses: {
-            /** @description Template Menu Item successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TemplateMenuItem"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Template Menu Item to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *              - labelType (by name)
-                 *      */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                /** @description search by MenuItem name */
-                search?: string;
-                /** @description Filterable fields. Use format: field=value. Available filters:
-                 *
-                 *                   - ** labelType ** (e.g., `labelType=5`) */
-                filters?: string[];
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["Label"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    LabelController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateLabelDto"];
-            };
-        };
-        responses: {
-            /** @description Label successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Label"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Label found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Label"];
-                };
-            };
-            /** @description Label not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Label successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Label not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateLabelDto"];
-            };
-        };
-        responses: {
-            /** @description Label successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["Label"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Label to update not found. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelTypeController_findAll: {
-        parameters: {
-            query?: {
-                limit?: number;
-                offset?: string;
-                /** @description Field to sort by. Available options:
-                 *
-                 *             - labelTypeName */
-                sortBy?: string;
-                /** @description Sort order: ASC or DESC */
-                sortOrder?: "ASC" | "DESC";
-                relations?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": {
-                        items?: components["schemas"]["LabelType"][];
-                        /** @example 2 */
-                        nextCursor?: string;
-                    };
-                };
-            };
-        };
-    };
-    LabelTypeController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateLabelTypeDto"];
-            };
-        };
-        responses: {
-            /** @description Label Type successfully created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["LabelType"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelTypeController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Label Type found */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["LabelType"];
-                };
-            };
-            /** @description Label Type not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelTypeController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Label Type successfully removed */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Label Type not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LabelTypeController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateLabelTypeDto"];
-            };
-        };
-        responses: {
-            /** @description Label Type successfully updated */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["LabelType"];
-                };
-            };
-            /** @description Bad request (validation error) */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Label Type to update not found. */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -9016,6 +6783,1963 @@ export interface operations {
             };
         };
     };
+    LabelController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *              - labelType (by name)
+                 *      */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                /** @description search by MenuItem name */
+                search?: string;
+                /** @description Filterable fields. Use format: field=value. Available filters:
+                 *
+                 *                   - ** labelType ** (e.g., `labelType=5`) */
+                filters?: string[];
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["Label"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    LabelController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateLabelDto"];
+            };
+        };
+        responses: {
+            /** @description Label successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Label"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LabelController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Label found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Label"];
+                };
+            };
+            /** @description Label not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LabelController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Label successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Label not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LabelController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateLabelDto"];
+            };
+        };
+        responses: {
+            /** @description Label successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Label"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Label to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LabelTypeController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *             - labelTypeName */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["LabelType"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    LabelTypeController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateLabelTypeDto"];
+            };
+        };
+        responses: {
+            /** @description Label Type successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LabelType"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LabelTypeController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Label Type found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LabelType"];
+                };
+            };
+            /** @description Label Type not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LabelTypeController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Label Type successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Label Type not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LabelTypeController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateLabelTypeDto"];
+            };
+        };
+        responses: {
+            /** @description Label Type successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LabelType"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Label Type to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemCategoryController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                 - categoryName */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["MenuItemCategory"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    MenuItemCategoryController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMenuItemCategoryDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Category successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemCategory"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemCategoryController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Category found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemCategory"];
+                };
+            };
+            /** @description Menu Item Category not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemCategoryController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Category successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Category not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemCategoryController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMenuItemCategoryDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Category successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemCategory"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Category to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemSizeController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                 - name */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["MenuItemSize"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    MenuItemSizeController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMenuItemSizeDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Size successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemSize"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemSizeController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Size found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemSize"];
+                };
+            };
+            /** @description Menu Item Size not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemSizeController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Size successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Size not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemSizeController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMenuItemSizeDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Size successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemSize"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Size to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *               - itemName'
+                 *
+                 *               - category (by name) */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                /** @description search by MenuItem name */
+                search?: string;
+                /** @description Filterable fields. Use format: field=value. Available filters:
+                 *
+                 *               - **category** (e.g., `category=5`) */
+                filters?: string[];
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["MenuItem"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    MenuItemController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMenuItemDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItem"];
+                };
+            };
+            /** @description Menu Item not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMenuItemDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerItemController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                 - containedItem name */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["MenuItemContainerItem"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    MenuItemContainerItemController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMenuItemContainerItemDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Component successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerItemController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Component found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerItem"];
+                };
+            };
+            /** @description Menu Item Component not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerItemController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Component successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Component not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerItemController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMenuItemContainerItemDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Component successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Component to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerOptionsController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["MenuItemContainerOptions"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    MenuItemContainerOptionsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMenuItemContainerOptionsDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Component Options created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerOptions"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerOptionsController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Component Options found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerOptions"];
+                };
+            };
+            /** @description Menu Item Component Options not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerOptionsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Menu Item Component Options successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Component Options not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerOptionsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMenuItemContainerOptionsDto"];
+            };
+        };
+        responses: {
+            /** @description Menu Item Component Options successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerOptions"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Component Options to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerRuleController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                     -validItem name */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["MenuItemContainerRule"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    MenuItemContainerRuleController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMenuItemContainerRuleDto"];
+            };
+        };
+        responses: {
+            /** @description Component Option successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerRule"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerRuleController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Component Option found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerRule"];
+                };
+            };
+            /** @description Component Option not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerRuleController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Component Option successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Component Option not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuItemContainerRuleController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMenuItemContainerRuleDto"];
+            };
+        };
+        responses: {
+            /** @description Component Option successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuItemContainerRule"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Menu Item Size to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *               - orderCategory name
+                 *
+                 *               - recipient
+                 *
+                 *               - fulfillmentDate
+                 *
+                 *               - createdAt */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                /** @description search by recipient name or orderItems menuItem name */
+                search?: string;
+                /** @description Filterable fields. Use format: field=value. Available filters:
+                 *
+                 *               - **orderCategory** (e.g., `orderCategory=5`)
+                 *
+                 *               - **isFrozen** (e.g., `isFrozen=true`)
+                 *
+                 *               - **fulfillmentType** (e.g., `fulfillmentType=pickup`) */
+                filters?: string[];
+                dateBy?: string;
+                /** @description Start date (inclusive) in ISO format (e.g., 2025-05-01) */
+                startDate?: string;
+                /** @description End date (inclusive) in ISO format (e.g., 2025-05-31) */
+                endDate?: string;
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["Order"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    OrderController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateOrderDto"];
+            };
+        };
+        responses: {
+            /** @description Order successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Order"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Order"];
+                };
+            };
+            /** @description Order not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateOrderDto"];
+            };
+        };
+        responses: {
+            /** @description Order successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Order"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderCategoryController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                 - categoryName */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["OrderCategory"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    OrderCategoryController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateOrderCategoryDto"];
+            };
+        };
+        responses: {
+            /** @description Order Type successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderCategory"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderCategoryController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order Type found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderCategory"];
+                };
+            };
+            /** @description Order Type not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderCategoryController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order Type successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order Type not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderCategoryController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateOrderCategoryDto"];
+            };
+        };
+        responses: {
+            /** @description Order Type successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderCategory"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order Type to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderMenuItemController_findAll: {
+        parameters: {
+            query: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                 - menuItem name '
+                 *
+                 *                 - quantity */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                search: string;
+                /** @description Filterable fields. Use format: field=value. Available filters:
+                 *
+                 *               - **order** (e.g., `order=5`) */
+                filters?: string[];
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["OrderMenuItem"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    OrderMenuItemController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateOrderMenuItemDto"];
+            };
+        };
+        responses: {
+            /** @description Order Menu Item successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderMenuItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderMenuItemController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order Menu Item found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderMenuItem"];
+                };
+            };
+            /** @description Order Menu Item not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderMenuItemController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order Menu Item successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order Menu Item not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderMenuItemController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateOrderMenuItemDto"];
+            };
+        };
+        responses: {
+            /** @description Order Menu Item successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderMenuItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order Menu Item to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderContainerItemController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                     - containedItem name */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["OrderContainerItem"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    OrderContainerItemController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateOrderContainerItemDto"];
+            };
+        };
+        responses: {
+            /** @description Order Menu Item Component successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderContainerItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderContainerItemController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order Menu Item Component found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderContainerItem"];
+                };
+            };
+            /** @description Order Menu Item Component not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderContainerItemController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Order Menu Item Component successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order Menu Item Component not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OrderContainerItemController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateOrderContainerItemDto"];
+            };
+        };
+        responses: {
+            /** @description Order Menu Item Component successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderContainerItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Order Menu Item Component to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     RecipeController_findAll: {
         parameters: {
             query?: {
@@ -9661,6 +9385,331 @@ export interface operations {
                 content?: never;
             };
             /** @description Recipe Ingredient to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateController_findAll: {
+        parameters: {
+            query?: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                 - templateName */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["Template"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    TemplateController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateTemplateDto"];
+            };
+        };
+        responses: {
+            /** @description Template successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Template"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Template found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Template"];
+                };
+            };
+            /** @description Template not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Template successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Template not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateTemplateDto"];
+            };
+        };
+        responses: {
+            /** @description Template successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Template"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Template to update not found. */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateMenuItemController_findAll: {
+        parameters: {
+            query: {
+                limit?: number;
+                offset?: string;
+                /** @description Field to sort by. Available options:
+                 *
+                 *                 - tablePosIndex */
+                sortBy?: string;
+                /** @description Sort order: ASC or DESC */
+                sortOrder?: "ASC" | "DESC";
+                search: string;
+                /** @description Filterable fields. Use format: field=value. Available filters:
+                 *
+                 *               - **parentTemplate** (e.g., `parentTemplate=5`) */
+                filters?: string[];
+                relations?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        items?: components["schemas"]["TemplateMenuItem"][];
+                        /** @example 2 */
+                        nextCursor?: string;
+                    };
+                };
+            };
+        };
+    };
+    TemplateMenuItemController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateTemplateMenuItemDto"];
+            };
+        };
+        responses: {
+            /** @description Template Menu Item successfully created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TemplateMenuItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateMenuItemController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Template Menu Item found */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TemplateMenuItem"];
+                };
+            };
+            /** @description Template Menu Item not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateMenuItemController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Template Menu Item successfully removed */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Template Menu Item not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TemplateMenuItemController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateTemplateMenuItemDto"];
+            };
+        };
+        responses: {
+            /** @description Template Menu Item successfully updated */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TemplateMenuItem"];
+                };
+            };
+            /** @description Bad request (validation error) */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Template Menu Item to update not found. */
             404: {
                 headers: {
                     [name: string]: unknown;

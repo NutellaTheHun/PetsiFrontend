@@ -20,8 +20,9 @@ function TemplateToCreateDto(entity: Partial<Template>): CreateTemplateDto {
     return {
         templateName: entity.templateName || "",
         isPie: entity.isPie,
-        templateItemDtos: templateMenuItemDtoConverter.toCreateMany(
-            entity.templateItems || []
+        templateItemDtos: templateMenuItemDtoConverter.toNestedMany(
+            entity.templateItems || [],
+            []
         ),
     };
 }

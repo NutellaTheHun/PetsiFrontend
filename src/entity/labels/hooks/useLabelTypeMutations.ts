@@ -4,6 +4,7 @@ import type {
     LabelType,
     UpdateLabelTypeDto,
 } from "../../entityTypes";
+import { labelTypeDtoConverter } from "../dto-converters/labelType.DtoConverter";
 import type { LabelTypeRenderContext } from "../property-render/LabelType.render";
 
 export type LabelTypeEditContext = Pick<
@@ -15,20 +16,6 @@ export type LabelTypeCreateContext = Pick<
     LabelTypeRenderContext,
     "setLabelTypeName" | "setLabelTypeLength" | "setLabelTypeWidth"
 >;
-
-// DTO converter for LabelType
-const labelTypeDtoConverter = {
-    toCreateDto: (entity: Partial<LabelType>): CreateLabelTypeDto => ({
-        labelTypeName: entity.labelTypeName || "",
-        labelTypeLength: entity.labelTypeLength || 0,
-        labelTypeWidth: entity.labelTypeWidth || 0,
-    }),
-    toUpdateDto: (entity: Partial<LabelType>): UpdateLabelTypeDto => ({
-        labelTypeName: entity.labelTypeName || "",
-        labelTypeLength: entity.labelTypeLength || 0,
-        labelTypeWidth: entity.labelTypeWidth || 0,
-    }),
-};
 
 // Context factory functions
 const createLabelTypeEditContext = (

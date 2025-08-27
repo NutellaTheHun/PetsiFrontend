@@ -21,8 +21,9 @@ function MenuItemContainerOptionsToCreateDto(
 ): CreateMenuItemContainerOptionsDto {
     return {
         parentContainerMenuItemId: entity.parentContainer?.id || 0,
-        containerRuleDtos: menuItemContainerRuleDtoConverter.toCreateMany(
-            entity.containerRules || []
+        containerRuleDtos: menuItemContainerRuleDtoConverter.toNestedMany(
+            entity.containerRules || [],
+            []
         ),
         validQuantity: entity.validQuantity || 0,
     };

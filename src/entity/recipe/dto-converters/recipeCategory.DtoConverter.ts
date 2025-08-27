@@ -21,8 +21,9 @@ function RecipeCategoryToCreateDto(
 ): CreateRecipeCategoryDto {
     return {
         categoryName: entity.categoryName || "",
-        subCategoryDtos: recipeSubCategoryDtoConverter.toCreateMany(
-            entity.subCategories || []
+        subCategoryDtos: recipeSubCategoryDtoConverter.toNestedMany(
+            entity.subCategories || [],
+            []
         ),
     };
 }

@@ -5,6 +5,7 @@ import type {
     UpdateUserDto,
     User,
 } from "../../entityTypes";
+import { userDtoConverter } from "../dto-converters/user.DtoConverter";
 import type { UserRenderContext } from "../property-render/User.render";
 
 export type UserEditContext = Pick<
@@ -16,26 +17,6 @@ export type UserCreateContext = Pick<
     UserRenderContext,
     "setUsername" | "setEmail" | "setRoles" | "setPassword"
 >;
-
-// DTO converter for User
-const userDtoConverter = {
-    toCreateDto: (
-        entity: Partial<User> & { password?: string }
-    ): CreateUserDto => ({
-        username: entity.username || "",
-        email: entity.email || "",
-        password: entity.password || "",
-        roleIds: entity.roles?.map((role) => role.id.toString()) || [],
-    }),
-    toUpdateDto: (
-        entity: Partial<User> & { password?: string }
-    ): UpdateUserDto => ({
-        username: entity.username || undefined,
-        email: entity.email || undefined,
-        password: entity.password || undefined,
-        roleIds: entity.roles?.map((role) => role.id.toString()),
-    }),
-};
 
 // Context factory functions
 const createUserEditContext = (

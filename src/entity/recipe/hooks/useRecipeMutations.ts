@@ -8,6 +8,7 @@ import type {
     UnitOfMeasure,
     UpdateRecipeDto,
 } from "../../entityTypes";
+import { recipeDtoConverter } from "../dto-converters/recipe.DtoConverter";
 import type { RecipeRenderContext } from "../property-render/Recipe.render";
 
 export type RecipeEditContext = Pick<
@@ -37,38 +38,6 @@ export type RecipeCreateContext = Pick<
     | "setCategory"
     | "setSubCategory"
 >;
-
-// DTO converter for Recipe
-const recipeDtoConverter = {
-    toCreateDto: (entity: Partial<Recipe>): CreateRecipeDto => ({
-        recipeName: entity.recipeName || "",
-        producedMenuItemId: entity.producedMenuItem?.id,
-        isIngredient: entity.isIngredient || false,
-        batchResultQuantity: entity.batchResultQuantity || 0,
-        batchResultMeasurementId: entity.batchResultMeasurement?.id || 0,
-        servingSizeQuantity: entity.servingSizeQuantity || 0,
-        servingSizeMeasurementId: entity.servingSizeMeasurement?.id || 0,
-        salesPrice: entity.salesPrice || 0,
-        categoryId: entity.category?.id,
-        subCategoryId: entity.subCategory?.id,
-    }),
-    toUpdateDto: (entity: Partial<Recipe>): UpdateRecipeDto => ({
-        recipeName: entity.recipeName || "",
-        producedMenuItemId: entity.producedMenuItem?.id ? {} : undefined,
-        isIngredient: entity.isIngredient || false,
-        batchResultQuantity: entity.batchResultQuantity ? {} : undefined,
-        batchResultMeasurementId: entity.batchResultMeasurement?.id
-            ? {}
-            : undefined,
-        servingSizeQuantity: entity.servingSizeQuantity ? {} : undefined,
-        servingSizeMeasurementId: entity.servingSizeMeasurement?.id
-            ? {}
-            : undefined,
-        salesPrice: entity.salesPrice ? {} : undefined,
-        categoryId: entity.category?.id ? {} : undefined,
-        subCategoryId: entity.subCategory?.id ? {} : undefined,
-    }),
-};
 
 // Context factory functions
 const createRecipeEditContext = (

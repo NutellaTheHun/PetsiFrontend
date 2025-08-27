@@ -3,10 +3,10 @@ type TCreateDto<T, C> = (entity: Partial<T>) => C;
 type TUpdateDto<T, U> = (entity: Partial<T>, editEntity: Partial<T>) => U;
 
 type NestedDtoResult<C, U> =
-    | { mode: "create"; toCreateDto: C }
-    | { mode: "update"; id: number; toUpdateDto: U };
+    | { mode: "create"; createDto: C }
+    | { mode: "update"; id: number; updateDto: U };
 
-interface BaseDtoConverter<T, C, U> {
+export interface BaseDtoConverter<T, C, U> {
     toCreate: (entity: Partial<T>) => C;
     toCreateMany: (entities: Partial<T>[]) => C[];
     toUpdate: (entity: Partial<T>, editEntity: Partial<T>) => U;
@@ -64,12 +64,12 @@ export function createNestedDtoConverter<T extends { id: number }, C, U>(
                 return {
                     mode: "update",
                     id: entity.id,
-                    toUpdateDto: toUpdateDtoFn(entity, editEntity),
+                    updateDto: toUpdateDtoFn(entity, editEntity),
                 };
             } else {
                 return {
                     mode: "create",
-                    toCreateDto: toCreateDtoFn(entity),
+                    createDto: toCreateDtoFn(entity),
                 };
             }
         },
@@ -82,7 +82,7 @@ export function createNestedDtoConverter<T extends { id: number }, C, U>(
                 if (editEntity.id === undefined) {
                     results.push({
                         mode: "create",
-                        toCreateDto: toCreateDtoFn(editEntity),
+                        createDto: toCreateDtoFn(editEntity),
                     });
                 } else {
                     const originalEntity = originalMap.get(editEntity.id);
@@ -94,7 +94,7 @@ export function createNestedDtoConverter<T extends { id: number }, C, U>(
                     results.push({
                         mode: "update",
                         id: editEntity.id,
-                        toUpdateDto: toUpdateDtoFn(originalEntity, editEntity),
+                        updateDto: toUpdateDtoFn(originalEntity, editEntity),
                     });
                 }
             }

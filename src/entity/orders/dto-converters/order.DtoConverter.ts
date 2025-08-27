@@ -6,7 +6,7 @@ import {
 import type { CreateOrderDto, Order, UpdateOrderDto } from "../../entityTypes";
 import { orderMenuItemDtoConverter } from "./orderMenuItem.DtoConverter";
 
-export const orderConverter = createDtoConverter<
+export const orderDtoConverter = createDtoConverter<
     Order,
     CreateOrderDto,
     UpdateOrderDto
@@ -26,8 +26,9 @@ function OrderToCreateDto(entity: Partial<Order>): CreateOrderDto {
         isFrozen: entity.isFrozen || false,
         isWeekly: entity.isWeekly || false,
         weeklyFulfillment: entity.weeklyFulfillment,
-        orderedMenuItemDtos: orderMenuItemDtoConverter.toCreateMany(
-            entity.orderedItems || []
+        orderedMenuItemDtos: orderMenuItemDtoConverter.toNestedMany(
+            entity.orderedItems || [],
+            []
         ),
     };
 }

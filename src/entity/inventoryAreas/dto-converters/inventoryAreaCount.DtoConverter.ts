@@ -21,8 +21,9 @@ function InventoryAreaCountToCreateDto(
 ): CreateInventoryAreaCountDto {
     return {
         inventoryAreaId: entity?.inventoryArea?.id || 0,
-        itemCountDtos: inventoryAreaItemDtoConverter.toCreateMany(
-            entity?.countedItems || []
+        itemCountDtos: inventoryAreaItemDtoConverter.toNestedMany(
+            entity?.countedItems || [],
+            []
         ),
     };
 }

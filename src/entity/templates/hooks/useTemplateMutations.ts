@@ -4,6 +4,7 @@ import type {
     Template,
     UpdateTemplateDto,
 } from "../../entityTypes";
+import { templateDtoConverter } from "../dto-converters/template.DtoConverter";
 import type { TemplateRenderContext } from "../property-render/Template.render";
 
 export type TemplateEditContext = Pick<
@@ -15,18 +16,6 @@ export type TemplateCreateContext = Pick<
     TemplateRenderContext,
     "setTemplateName" | "setIsPie"
 >;
-
-// DTO converter for Template
-const templateDtoConverter = {
-    toCreateDto: (entity: Partial<Template>): CreateTemplateDto => ({
-        templateName: entity.templateName || "",
-        isPie: entity.isPie || false,
-    }),
-    toUpdateDto: (entity: Partial<Template>): UpdateTemplateDto => ({
-        templateName: entity.templateName || "",
-        isPie: entity.isPie || false,
-    }),
-};
 
 // Context factory functions
 const createTemplateEditContext = (

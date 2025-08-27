@@ -1,20 +1,11 @@
 import { useEntityMutations } from "../../../lib/entityHookTemplates/UseEntityMutations";
 import type { CreateRoleDto, Role, UpdateRoleDto } from "../../entityTypes";
+import { roleDtoConverter } from "../dto-converters/role.DtoConverter";
 import type { RoleRenderContext } from "../property-render/Role.render";
 
 export type RoleEditContext = Pick<RoleRenderContext, "setRoleName">;
 
 export type RoleCreateContext = Pick<RoleRenderContext, "setRoleName">;
-
-// DTO converter for Role
-const roleDtoConverter = {
-    toCreateDto: (entity: Partial<Role>): CreateRoleDto => ({
-        roleName: entity.roleName || "",
-    }),
-    toUpdateDto: (entity: Partial<Role>): UpdateRoleDto => ({
-        roleName: entity.roleName || "",
-    }),
-};
 
 // Context factory functions
 const createRoleEditContext = (

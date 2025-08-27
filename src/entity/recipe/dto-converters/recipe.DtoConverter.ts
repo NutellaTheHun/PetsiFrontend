@@ -28,8 +28,9 @@ function RecipeToCreateDto(entity: Partial<Recipe>): CreateRecipeDto {
         salesPrice: entity.salesPrice || 0,
         categoryId: entity.category?.id || 0,
         subCategoryId: entity.subCategory?.id || 0,
-        ingredientDtos: recipeIngredientDtoConverter.toCreateMany(
-            entity.ingredients || []
+        ingredientDtos: recipeIngredientDtoConverter.toNestedMany(
+            entity.ingredients || [],
+            []
         ),
     };
 }

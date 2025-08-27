@@ -22,8 +22,9 @@ function InventoryAreaItemToCreateDto(
             countedInventoryItemId: entity.countedItem?.id || 0,
             countedAmount: entity.amount || 0,
             countedItemSizeId: entity.countedItemSize?.id || 0,
-            countedItemSizeDto: inventoryItemSizeDtoConverter.toCreate(
-                entity.countedItemSize
+            countedItemSizeDto: inventoryItemSizeDtoConverter.toNested(
+                entity.countedItemSize,
+                {}
             ),
         };
     } else {

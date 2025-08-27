@@ -4,6 +4,7 @@ import type {
     MenuItemCategory,
     UpdateMenuItemCategoryDto,
 } from "../../entityTypes";
+import { menuItemCategoryDtoConverter } from "../dto-converters/menuItemCategory.DtoConverter";
 import type { MenuItemCategoryRenderContext } from "../property-render/MenuItemCategory.render";
 
 export type MenuItemCategoryEditContext = Pick<
@@ -15,20 +16,6 @@ export type MenuItemCategoryCreateContext = Pick<
     MenuItemCategoryRenderContext,
     "setCategoryName"
 >;
-
-// DTO converter for MenuItemCategory
-const menuItemCategoryDtoConverter = {
-    toCreateDto: (
-        entity: Partial<MenuItemCategory>
-    ): CreateMenuItemCategoryDto => ({
-        categoryName: entity.categoryName || "",
-    }),
-    toUpdateDto: (
-        entity: Partial<MenuItemCategory>
-    ): UpdateMenuItemCategoryDto => ({
-        categoryName: entity.categoryName || "",
-    }),
-};
 
 // Context factory functions
 const createMenuItemCategoryEditContext = (

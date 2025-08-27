@@ -5,6 +5,7 @@ import type {
     RecipeSubCategory,
     UpdateRecipeSubCategoryDto,
 } from "../../entityTypes";
+import { recipeSubCategoryDtoConverter } from "../dto-converters/recipeSubCategory.DtoConverter";
 import type { RecipeSubCategoryRenderContext } from "../property-render/RecipeSubCategory.render";
 
 export type RecipeSubCategoryEditContext = Pick<
@@ -16,21 +17,6 @@ export type RecipeSubCategoryCreateContext = Pick<
     RecipeSubCategoryRenderContext,
     "setSubCategoryName" | "setParentCategory"
 >;
-
-// DTO converter for RecipeSubCategory
-const recipeSubCategoryDtoConverter = {
-    toCreateDto: (
-        entity: Partial<RecipeSubCategory>
-    ): CreateRecipeSubCategoryDto => ({
-        subCategoryName: entity.subCategoryName || "",
-        parentCategoryId: entity.parentCategory?.id || 0,
-    }),
-    toUpdateDto: (
-        entity: Partial<RecipeSubCategory>
-    ): UpdateRecipeSubCategoryDto => ({
-        subCategoryName: entity.subCategoryName || "",
-    }),
-};
 
 // Context factory functions
 const createRecipeSubCategoryEditContext = (

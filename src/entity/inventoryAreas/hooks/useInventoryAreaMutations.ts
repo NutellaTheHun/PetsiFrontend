@@ -4,6 +4,7 @@ import type {
     InventoryArea,
     UpdateInventoryAreaDto,
 } from "../../entityTypes";
+import { inventoryAreaDtoConverter } from "../dto-converters/inventoryArea.DtoConverter";
 import type { InventoryAreaRenderContext } from "../property-render/InventoryArea.render";
 
 export type InventoryAreaEditContext = Pick<
@@ -15,16 +16,6 @@ export type InventoryAreaCreateContext = Pick<
     InventoryAreaRenderContext,
     "setAreaName"
 >;
-
-// DTO converter for InventoryArea
-const inventoryAreaDtoConverter = {
-    toCreateDto: (entity: Partial<InventoryArea>): CreateInventoryAreaDto => ({
-        areaName: entity.areaName || "",
-    }),
-    toUpdateDto: (entity: Partial<InventoryArea>): UpdateInventoryAreaDto => ({
-        areaName: entity.areaName || "",
-    }),
-};
 
 // Context factory functions
 const createInventoryAreaEditContext = (

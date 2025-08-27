@@ -4,6 +4,7 @@ import type {
     InventoryItemPackage,
     UpdateInventoryItemPackageDto,
 } from "../../entityTypes";
+import { inventoryItemPackageDtoConverter } from "../dto-converters/inventoryItemPackage.DtoConverter";
 import type { InventoryItemPackageRenderContext } from "../property-render/InventoryItemPackage.render";
 
 export type InventoryItemPackageEditContext = Pick<
@@ -15,20 +16,6 @@ export type InventoryItemPackageCreateContext = Pick<
     InventoryItemPackageRenderContext,
     "setPackageName"
 >;
-
-// DTO converter for InventoryItemPackage
-const inventoryItemPackageDtoConverter = {
-    toCreateDto: (
-        entity: Partial<InventoryItemPackage>
-    ): CreateInventoryItemPackageDto => ({
-        packageName: entity.packageName || "",
-    }),
-    toUpdateDto: (
-        entity: Partial<InventoryItemPackage>
-    ): UpdateInventoryItemPackageDto => ({
-        packageName: entity.packageName || "",
-    }),
-};
 
 // Context factory functions
 const createInventoryItemPackageEditContext = (

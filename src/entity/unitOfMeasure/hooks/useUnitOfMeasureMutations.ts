@@ -5,6 +5,7 @@ import type {
     UnitOfMeasureCategory,
     UpdateUnitOfMeasureDto,
 } from "../../entityTypes";
+import { unitOfMeasureDtoConverter } from "../dto-converters/unitOfMeasure.DtoConverter";
 import type { UnitOfMeasureRenderContext } from "../property-render/UnitOfMeasure.render";
 
 export type UnitOfMeasureEditContext = Pick<
@@ -16,22 +17,6 @@ export type UnitOfMeasureCreateContext = Pick<
     UnitOfMeasureRenderContext,
     "setName" | "setAbbreviation" | "setCategory" | "setConversionFactorToBase"
 >;
-
-// DTO converter for UnitOfMeasure
-const unitOfMeasureDtoConverter = {
-    toCreateDto: (entity: Partial<UnitOfMeasure>): CreateUnitOfMeasureDto => ({
-        unitName: entity.name || "",
-        abbreviation: entity.abbreviation || "",
-        categoryId: entity.category?.id || 0,
-        conversionFactorToBase: entity.conversionFactorToBase,
-    }),
-    toUpdateDto: (entity: Partial<UnitOfMeasure>): UpdateUnitOfMeasureDto => ({
-        unitName: entity.name,
-        abbreviation: entity.abbreviation,
-        categoryId: entity.category?.id ? {} : undefined,
-        conversionFactorToBase: entity.conversionFactorToBase,
-    }),
-};
 
 // Context factory functions
 const createUnitOfMeasureEditContext = (

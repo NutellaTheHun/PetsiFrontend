@@ -21,8 +21,9 @@ export const menuItemDtoConverter = createDtoConverter<
 function MenuItemToCreateDto(entity: Partial<MenuItem>): CreateMenuItemDto {
     let containerOptions = null;
     if (entity.containerOptions) {
-        containerOptions = menuItemContainerOptionsDtoConverter.toCreate(
-            entity.containerOptions
+        containerOptions = menuItemContainerOptionsDtoConverter.toNested(
+            entity.containerOptions,
+            {}
         );
     }
 
@@ -31,8 +32,9 @@ function MenuItemToCreateDto(entity: Partial<MenuItem>): CreateMenuItemDto {
         entity.definedContainerItems &&
         entity.definedContainerItems?.length > 0
     ) {
-        definedContainerItems = menuItemContainerItemDtoConverter.toCreateMany(
-            entity.definedContainerItems || []
+        definedContainerItems = menuItemContainerItemDtoConverter.toNestedMany(
+            entity.definedContainerItems || [],
+            []
         );
     }
 
@@ -54,12 +56,9 @@ function MenuItemToCreateDto(entity: Partial<MenuItem>): CreateMenuItemDto {
 
         isParbake: entity.isParbake,
 
-        definedContainerItemDtos:
-            definedContainerItems && definedContainerItems.length > 0
-                ? definedContainerItems
-                : undefined,
+        definedContainerItemDtos: definedContainerItems ?? undefined,
 
-        containerOptionDto: containerOptions || undefined,
+        containerOptionDto: containerOptions ?? undefined,
     };
 }
 

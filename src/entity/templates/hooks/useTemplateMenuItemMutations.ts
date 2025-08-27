@@ -6,6 +6,7 @@ import type {
     TemplateMenuItem,
     UpdateTemplateMenuItemDto,
 } from "../../entityTypes";
+import { templateMenuItemDtoConverter } from "../dto-converters/templateMenuItem.DtoConverter";
 import type { TemplateMenuItemRenderContext } from "../property-render/TemplateMenuItem.render";
 
 export type TemplateMenuItemEditContext = Pick<
@@ -17,26 +18,6 @@ export type TemplateMenuItemCreateContext = Pick<
     TemplateMenuItemRenderContext,
     "setDisplayName" | "setMenuItem" | "setTablePosIndex" | "setParentTemplate"
 >;
-
-// DTO converter for TemplateMenuItem
-const templateMenuItemDtoConverter = {
-    toCreateDto: (
-        entity: Partial<TemplateMenuItem>
-    ): CreateTemplateMenuItemDto => ({
-        displayName: entity.displayName || "",
-        menuItemId: entity.menuItem?.id || 0,
-        tablePosIndex: entity.tablePosIndex || 0,
-        templateId: entity.parentTemplate?.id || 0,
-    }),
-    toUpdateDto: (
-        entity: Partial<TemplateMenuItem>
-    ): UpdateTemplateMenuItemDto => ({
-        displayName: entity.displayName || "",
-        menuItemId: entity.menuItem?.id || 0,
-        tablePosIndex: entity.tablePosIndex || 0,
-        templateId: entity.parentTemplate?.id || 0,
-    }),
-};
 
 // Context factory functions
 const createTemplateMenuItemEditContext = (

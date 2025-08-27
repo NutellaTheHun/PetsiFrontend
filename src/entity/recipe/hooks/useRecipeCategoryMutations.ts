@@ -4,6 +4,7 @@ import type {
     RecipeCategory,
     UpdateRecipeCategoryDto,
 } from "../../entityTypes";
+import { recipeCategoryDtoConverter } from "../dto-converters/recipeCategory.DtoConverter";
 import type { RecipeCategoryRenderContext } from "../property-render/RecipeCategory.render";
 
 export type RecipeCategoryEditContext = Pick<
@@ -15,20 +16,6 @@ export type RecipeCategoryCreateContext = Pick<
     RecipeCategoryRenderContext,
     "setCategoryName"
 >;
-
-// DTO converter for RecipeCategory
-const recipeCategoryDtoConverter = {
-    toCreateDto: (
-        entity: Partial<RecipeCategory>
-    ): CreateRecipeCategoryDto => ({
-        categoryName: entity.categoryName || "",
-    }),
-    toUpdateDto: (
-        entity: Partial<RecipeCategory>
-    ): UpdateRecipeCategoryDto => ({
-        categoryName: entity.categoryName || "",
-    }),
-};
 
 // Context factory functions
 const createRecipeCategoryEditContext = (

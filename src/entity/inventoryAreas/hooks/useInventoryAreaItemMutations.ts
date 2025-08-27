@@ -7,6 +7,7 @@ import type {
     InventoryItemSize,
     UpdateInventoryAreaItemDto,
 } from "../../entityTypes";
+import { inventoryAreaItemDtoConverter } from "../dto-converters/inventoryAreaItem.DtoConverter";
 import type { InventoryAreaItemRenderContext } from "../property-render/InventoryAreaItem.render";
 
 export type InventoryAreaItemEditContext = Pick<
@@ -21,40 +22,6 @@ export type InventoryAreaItemCreateContext = Pick<
     | "setAmount"
     | "setCountedItemSize"
 >;
-
-// DTO converter for InventoryAreaItem
-const inventoryAreaItemDtoConverter = {
-    toCreateDto: (
-        entity: Partial<InventoryAreaItem>
-    ): CreateInventoryAreaItemDto => ({
-        parentInventoryCountId: entity.parentInventoryCount?.id || 0,
-        countedInventoryItemId: entity.countedItem?.id || 0,
-        countedAmount: entity.amount || 0,
-        countedItemSizeId: entity.countedItemSize?.id || 0,
-        countedItemSizeDto: {
-            mode: "create",
-            measureUnitId: entity.countedItemSize?.measureUnit?.id || 0,
-            measureAmount: entity.countedItemSize?.measureAmount || 0,
-            inventoryPackageId: entity.countedItemSize?.packageType?.id || 0,
-            cost: Number(entity.countedItemSize?.cost) || 0,
-        },
-    }),
-    toUpdateDto: (
-        entity: Partial<InventoryAreaItem>
-    ): UpdateInventoryAreaItemDto => ({
-        countedInventoryItemId: entity.countedItem?.id,
-        countedAmount: entity.amount,
-        countedItemSizeId: entity.countedItemSize?.id,
-        countedItemSizeDto: {
-            mode: "update",
-            id: entity.countedItemSize?.id || 0,
-            measureUnitId: entity.countedItemSize?.measureUnit?.id,
-            measureAmount: entity.countedItemSize?.measureAmount,
-            inventoryPackageId: entity.countedItemSize?.packageType?.id,
-            cost: Number(entity.countedItemSize?.cost),
-        },
-    }),
-};
 
 // Context factory functions
 const createInventoryAreaItemEditContext = (

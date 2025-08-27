@@ -7,6 +7,7 @@ import type {
     OrderMenuItem,
     UpdateOrderMenuItemDto,
 } from "../../entityTypes";
+import { orderMenuItemDtoConverter } from "../dto-converters/orderMenuItem.DtoConverter";
 import type { OrderMenuItemRenderContext } from "../property-render/OrderMenuItem.render";
 
 export type OrderMenuItemEditContext = Pick<
@@ -18,21 +19,6 @@ export type OrderMenuItemCreateContext = Pick<
     OrderMenuItemRenderContext,
     "setOrder" | "setMenuItem" | "setSize" | "setQuantity"
 >;
-
-// DTO converter for OrderMenuItem
-const orderMenuItemDtoConverter = {
-    toCreateDto: (entity: Partial<OrderMenuItem>): CreateOrderMenuItemDto => ({
-        orderId: entity.order?.id || 0,
-        menuItemId: entity.menuItem?.id || 0,
-        menuItemSizeId: entity.size?.id || 0,
-        quantity: entity.quantity || 0,
-    }),
-    toUpdateDto: (entity: Partial<OrderMenuItem>): UpdateOrderMenuItemDto => ({
-        menuItemId: entity.menuItem?.id,
-        menuItemSizeId: entity.size?.id,
-        quantity: entity.quantity,
-    }),
-};
 
 // Context factory functions
 const createOrderMenuItemEditContext = (

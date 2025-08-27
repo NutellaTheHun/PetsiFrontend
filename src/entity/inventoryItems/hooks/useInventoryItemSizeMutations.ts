@@ -4,8 +4,9 @@ import type {
     InventoryItemPackage,
     InventoryItemSize,
     UnitOfMeasure,
-    UpdateChildInventoryItemSizeDto,
+    UpdateInventoryItemSizeDto,
 } from "../../entityTypes";
+import { inventoryItemSizeDtoConverter } from "../dto-converters/inventoryItemSize.DtoConverter";
 import type { InventoryItemSizeRenderContext } from "../property-render/InventoryItemSize.render";
 
 // Define separate context types for create and update
@@ -60,11 +61,12 @@ export function useInventoryItemSizeMutations() {
     return useEntityMutations<
         InventoryItemSize,
         CreateInventoryItemSizeDto,
-        UpdateChildInventoryItemSizeDto,
+        UpdateInventoryItemSizeDto,
         InventoryItemSizeEditContext,
         InventoryItemSizeCreateContext
     >({
         endpoint: "/inventory-item-sizes",
+        dtoConverter: inventoryItemSizeDtoConverter,
         createEditContext: createInventoryItemSizeEditContext,
         createCreateContext: createInventoryItemSizeCreateContext,
     });

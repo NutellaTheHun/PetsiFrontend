@@ -21,8 +21,9 @@ function OrderMenuItemToCreateDto(
 ): CreateOrderMenuItemDto {
     let containerItems = null;
     if (entity.orderedContainerItems) {
-        containerItems = orderContainerItemDtoConverter.toCreateMany(
-            entity.orderedContainerItems
+        containerItems = orderContainerItemDtoConverter.toNestedMany(
+            entity.orderedContainerItems,
+            []
         );
     }
     return {

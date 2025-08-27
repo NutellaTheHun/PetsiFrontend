@@ -7,6 +7,7 @@ import type {
     OrderMenuItem,
     UpdateOrderContainerItemDto,
 } from "../../entityTypes";
+import { orderContainerItemDtoConverter } from "../dto-converters/orderContainerItem.DtoConverter";
 import type { OrderContainerItemRenderContext } from "../property-render/OrderContainerItem.render";
 
 export type OrderContainerItemEditContext = Pick<
@@ -21,27 +22,6 @@ export type OrderContainerItemCreateContext = Pick<
     | "setQuantity"
     | "setParentOrderItem"
 >;
-
-// DTO converter for OrderContainerItem
-const orderContainerItemDtoConverter = {
-    toCreateDto: (
-        entity: Partial<OrderContainerItem>
-    ): CreateOrderContainerItemDto => ({
-        parentOrderMenuItemId: entity.parentOrderItem?.id || 0,
-        parentContainerMenuItemId: entity.parentOrderItem?.menuItem?.id || 0,
-        containedMenuItemId: entity.containedItem?.id || 0,
-        containedMenuItemSizeId: entity.containedItemSize?.id || 0,
-        quantity: entity.quantity || 0,
-    }),
-    toUpdateDto: (
-        entity: Partial<OrderContainerItem>
-    ): UpdateOrderContainerItemDto => ({
-        parentContainerMenuItemId: entity.parentOrderItem?.menuItem?.id,
-        containedMenuItemId: entity.containedItem?.id,
-        containedMenuItemSizeId: entity.containedItemSize?.id,
-        quantity: entity.quantity,
-    }),
-};
 
 // Context factory functions
 const createOrderContainerItemEditContext = (

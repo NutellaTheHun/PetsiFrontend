@@ -23,8 +23,9 @@ function InventoryItemToCreateDto(
         itemName: entity.itemName || "",
         inventoryItemCategoryId: entity?.category?.id || undefined,
         vendorId: entity?.vendor?.id || undefined,
-        itemSizeDtos: inventoryItemSizeDtoConverter.toCreateMany(
-            entity.itemSizes || []
+        itemSizeDtos: inventoryItemSizeDtoConverter.toNestedMany(
+            entity.itemSizes || [],
+            []
         ),
     };
 }

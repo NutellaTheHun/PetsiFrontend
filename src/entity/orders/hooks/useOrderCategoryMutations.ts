@@ -4,10 +4,7 @@ import type {
     OrderCategory,
     UpdateOrderCategoryDto,
 } from "../../entityTypes";
-import {
-    OrderCategoryToCreateDto,
-    OrderCategoryToUpdateDto,
-} from "../dto-converters/orderCategory.DtoConverter";
+import { orderCategoryDtoConverter } from "../dto-converters/orderCategory.DtoConverter";
 import type { OrderCategoryRenderContext } from "../property-render/OrderCategory.render";
 
 export type OrderCategoryEditContext = Pick<
@@ -19,12 +16,6 @@ export type OrderCategoryCreateContext = Pick<
     OrderCategoryRenderContext,
     "setCategoryName"
 >;
-
-// DTO converter for OrderCategory
-const orderCategoryDtoConverter = {
-    toCreateDto: OrderCategoryToCreateDto,
-    toUpdateDto: OrderCategoryToUpdateDto,
-};
 
 // Context factory functions
 const createOrderCategoryEditContext = (

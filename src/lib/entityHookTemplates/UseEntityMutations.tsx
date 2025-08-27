@@ -1,7 +1,7 @@
 import { useQueryClient } from "@tanstack/react-query";
-import isEqual from "fast-deep-equal";
 import { useState } from "react";
 import { $api } from "../app-client";
+import type { BaseDtoConverter } from "../dtoConverters/dtoConverter.factory";
 
 export type EntityMutationState = "edit" | "create";
 
@@ -18,19 +18,6 @@ export interface BaseUpdateDto {}
 export interface BaseEditContext {}
 export interface BaseCreateContext {}
 
-// DTO conversion utility types
-export interface DtoConverter<
-    TEntity extends BaseEntity,
-    TCreateDto extends BaseCreateDto,
-    TUpdateDto extends BaseUpdateDto
-> {
-    toCreateDto: (entity: Partial<TEntity>) => TCreateDto;
-    toUpdateDto: (
-        originalEntity: Partial<TEntity>,
-        editedEntity: Partial<TEntity>
-    ) => TUpdateDto;
-}
-
 // Configuration for entity mutations
 export interface EntityMutationsConfig<
     TEntity extends BaseEntity,
@@ -40,7 +27,7 @@ export interface EntityMutationsConfig<
     TCreateContext extends BaseCreateContext
 > {
     endpoint: string;
-    dtoConverter?: DtoConverter<TEntity, TCreateDto, TUpdateDto>;
+    dtoConverter?: BaseDtoConverter<TEntity, TCreateDto, TUpdateDto>;
     // Edit context for updating existing entities
     createEditContext: (
         editInstance: Partial<TEntity> | null,
@@ -169,7 +156,7 @@ export function useEntityMutations<
         if (!createInstance) return;
 
         if (config.dtoConverter) {
-            const createDto = config.dtoConverter.toCreateDto(createInstance);
+            const createDto = config.dtoConverter.toCreate(createInstance);
             createRequest.mutate({ body: createDto });
         }
     };
@@ -178,7 +165,7 @@ export function useEntityMutations<
         if (!editInstance || !originalEditInstance) return;
 
         if (config.dtoConverter) {
-            const updateDto = config.dtoConverter.toUpdateDto(
+            const updateDto = config.dtoConverter.toUpdate(
                 originalEditInstance,
                 editInstance
             );
@@ -208,30 +195,4 @@ export function useEntityMutations<
         updateEntity,
         deleteEntity,
     };
-}
-
-function diffDtoFields<T extends Record<string, any>>(
-    original: Partial<T>,
-    updated: Partial<T>
-): Partial<T> {
-    const result: Partial<T> = {};
-    for (const key in updated) {
-        if (
-            updated.hasOwnProperty(key) &&
-            !isEqual(updated[key], original[key])
-        ) {
-            result[key] = updated[key];
-        }
-    }
-    return result;
-}
-
-function cleanDto<T extends Record<string, any>>(dto: T): Partial<T> {
-    const result: Partial<T> = {};
-    for (const key in dto) {
-        if (dto[key] !== undefined) {
-            result[key] = dto[key];
-        }
-    }
-    return result;
 }

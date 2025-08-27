@@ -6,6 +6,7 @@ import type {
     InventoryItemVendor,
     UpdateInventoryItemDto,
 } from "../../entityTypes";
+import { inventoryItemDtoConverter } from "../dto-converters/inventoryItem.DtoConverter";
 import type { InventoryItemRenderContext } from "../property-render/InventoryItem.render";
 
 export type InventoryItemEditContext = Pick<
@@ -17,20 +18,6 @@ export type InventoryItemCreateContext = Pick<
     InventoryItemRenderContext,
     "setItemName" | "setCategory" | "setVendor"
 >;
-
-// DTO converter for InventoryItem
-const inventoryItemDtoConverter = {
-    toCreateDto: (entity: Partial<InventoryItem>): CreateInventoryItemDto => ({
-        itemName: entity.itemName || "",
-        inventoryItemCategoryId: entity.category?.id || 0,
-        vendorId: entity.vendor?.id || 0,
-    }),
-    toUpdateDto: (entity: Partial<InventoryItem>): UpdateInventoryItemDto => ({
-        itemName: entity.itemName,
-        inventoryItemCategoryId: entity.category?.id,
-        vendorId: entity.vendor?.id,
-    }),
-};
 
 // Context factory functions
 const createInventoryItemEditContext = (

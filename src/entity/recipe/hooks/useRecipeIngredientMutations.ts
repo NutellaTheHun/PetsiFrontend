@@ -7,6 +7,7 @@ import type {
     UnitOfMeasure,
     UpdateRecipeIngredientDto,
 } from "../../entityTypes";
+import { recipeIngredientDtoConverter } from "../dto-converters/recipeIngredient.DtoConverter";
 import type { RecipeIngredientRenderContext } from "../property-render/RecipeIngredient.render";
 
 export type RecipeIngredientEditContext = Pick<
@@ -25,30 +26,6 @@ export type RecipeIngredientCreateContext = Pick<
     | "setQuantity"
     | "setQuantityMeasure"
 >;
-
-// DTO converter for RecipeIngredient
-const recipeIngredientDtoConverter = {
-    toCreateDto: (
-        entity: Partial<RecipeIngredient>
-    ): CreateRecipeIngredientDto => ({
-        parentRecipeId: entity.parentRecipe?.id || 0,
-        ingredientInventoryItemId:
-            entity.ingredientInventoryItem?.id || undefined,
-        ingredientRecipeId: entity.ingredientRecipe?.id || undefined,
-        quantity: entity.quantity || 0,
-        quantityMeasurementId: entity.quantityMeasure?.id || 0,
-    }),
-    toUpdateDto: (
-        entity: Partial<RecipeIngredient>
-    ): UpdateRecipeIngredientDto => ({
-        quantity: entity.quantity || 0,
-        quantityMeasurementId: entity.quantityMeasure?.id || 0,
-        ingredientInventoryItemId: entity.ingredientInventoryItem?.id
-            ? {}
-            : undefined,
-        ingredientRecipeId: entity.ingredientRecipe?.id ? {} : undefined,
-    }),
-};
 
 // Context factory functions
 const createRecipeIngredientEditContext = (
