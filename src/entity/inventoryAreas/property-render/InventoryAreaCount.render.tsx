@@ -1,0 +1,103 @@
+import { Text } from "@mantine/core";
+import {
+    EntityPropertyRenderer,
+    type EntityDataContext,
+    type PropertyRendererRecord,
+} from "../../../lib/entityUIDefinitions/EntityPropertyRenderer";
+import {
+    isEditOrCreate,
+    type GenericStatefulEntity,
+} from "../../../lib/GenericStatefulEntity";
+import { DropdownSelection } from "../../../lib/uiComponents/input/DropdownSelection";
+import type {
+    InventoryArea,
+    InventoryAreaCount,
+    InventoryItem,
+} from "../../entityTypes";
+
+export type InventoryAreaCountRenderContext = {
+    setInventoryArea: (area: InventoryArea) => void;
+};
+
+export interface InventoryAreaCountDataContext
+    extends EntityDataContext<InventoryAreaCount> {
+    inventoryAreas?: InventoryArea[];
+}
+
+const renderedId = (
+    value: number,
+    _statefulInstance: GenericStatefulEntity<InventoryAreaCount>,
+    _context: InventoryAreaCountRenderContext
+) => {
+    return <Text>{value ?? "  "}</Text>;
+};
+
+const renderedCountDate = (
+    value: string,
+    _statefulInstance: GenericStatefulEntity<InventoryAreaCount>,
+    _context: InventoryAreaCountRenderContext
+) => {
+    if (value) {
+        return <Text>{value}</Text>;
+    }
+    return <Text>{new Date().toISOString()}</Text>;
+};
+
+const renderedInventoryArea = (
+    value: InventoryArea,
+    statefulInstance: GenericStatefulEntity<InventoryAreaCount>,
+    context: InventoryAreaCountRenderContext,
+    dataContext?: InventoryAreaCountDataContext
+) => {
+    if (isEditOrCreate(statefulInstance)) {
+        return (
+            <DropdownSelection<InventoryArea>
+                totalOptions={dataContext?.inventoryAreas ?? []}
+                selectedOption={value}
+                onOptionChange={context.setInventoryArea}
+                labelKey="areaName"
+            />
+        );
+    }
+    return <Text>{value?.areaName ?? "No area"}</Text>;
+};
+
+const renderedCountedItems = (
+    value: InventoryItem[],
+    _statefulInstance: GenericStatefulEntity<InventoryAreaCount>,
+    _context: InventoryAreaCountRenderContext
+) => {
+    return <Text>{`${value?.length || 0} counted items`}</Text>;
+};
+
+export const inventoryAreaCountPropertyRenderer: PropertyRendererRecord<InventoryAreaCount> =
+    {
+        id: renderedId,
+        countDate: renderedCountDate,
+        inventoryArea: renderedInventoryArea,
+        countedItems: renderedCountedItems,
+    };
+
+export type InventoryAreaCountRenderProps = {
+    entityProp: keyof InventoryAreaCount;
+    statefulInstance: GenericStatefulEntity<InventoryAreaCount>;
+    context: InventoryAreaCountRenderContext;
+    dataContext?: InventoryAreaCountDataContext;
+};
+
+export function InventoryAreaCountRender({
+    entityProp,
+    statefulInstance,
+    context,
+    dataContext,
+}: InventoryAreaCountRenderProps) {
+    return (
+        <EntityPropertyRenderer
+            entityProp={entityProp}
+            statefulInstance={statefulInstance}
+            context={context}
+            propertyRenderer={inventoryAreaCountPropertyRenderer}
+            dataContext={dataContext}
+        />
+    );
+}
